@@ -1,0 +1,30 @@
+city_id,city,state,region,city_tier,market_type
+CTY001,Ahmedabad,Gujarat,West,Tier 1,Urban
+CTY002,Bengaluru,Karnataka,South,Tier 1,Urban
+CTY003,Bhopal,Madhya Pradesh,West,Tier 2,Urban
+CTY004,Bhubaneswar,Odisha  ,East,Tier 2,Urban
+CTY005,Chennai,Tamil Nadu,South,Tier 1,Urban
+CTY006,Coimbatore,Tamil Nadu,South,Tier 2,Urban
+CTY007,Gurugram,Haryana,North,Tier 1,Urban
+CTY008,Guwahati,Assam,East,Tier 2,Urban
+CTY009,Hubballi,Karnataka,South,Tier 3,Semi-urban
+CTY010,Hyderabad,Telangana,South,Tier 1,Urban
+CTY011,Indore,Madhya Pradesh,West,Tier 2,Urban
+CTY012,Jaipur,Rajasthan,north,Tier 2,Urban
+CTY013,Jodhpur,Rajasthan,North,Tier 3,Semi-urban
+CTY014,Kochi,Kerala,South,Tier 2,Urban
+CTY015,Kolkata,West Bengal,East,Tier 1,Urban
+CTY016,Lucknow,Uttar Pradesh,North,Tier 2,Urban
+CTY017,Ludhiana,Punjab,North,Tier 2,Urban
+CTY018,Madurai,Tamil Nadu,South,Tier 3,Semi-urban
+CTY019,Mumbai,Maharashtra,West,Tier 1,Urban
+CTY020,Mysuru,Karnataka,South,Tier 2,Urban
+CTY021,Nagpur,Maharashtra,West,Tier 2,Urban
+CTY022,Nashik,Maharashtra,West,Tier 3,Semi-urban
+CTY023,New Delhi,Delhi,North,Tier 1,Urban
+CTY024,Noida,Uttar Pradesh,North,Tier 1,Urban
+CTY025,Patna,Bihar,East,Tier 2,Urban
+CTY026,Pune,Maharashtra,West,Tier 1,Urban
+CTY027,Rajkot,Gujarat,West,Tier 3,Semi-urban
+CTY028,Surat,Gujarat,West,Tier 2,Urban
+CTY029,Visakhapatnam,Andhra Pradesh,South,Tier 2,Urban

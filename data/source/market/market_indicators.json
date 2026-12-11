@@ -1,0 +1,5514 @@
+{
+ "provider": "market-data-feed",
+ "granularity": "month x state",
+ "data": [
+  {
+   "month_date": "2023-11-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.71,
+   "charging_stations_count": 383,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 25545,
+   "ev_penetration_pct": 3.7
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 97.99,
+   "charging_stations_count": 191,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 21851,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.0,
+   "charging_stations_count": 191,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 42459,
+   "ev_penetration_pct": 2.3
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.7,
+   "charging_stations_count": 894,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 41858,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.53,
+   "charging_stations_count": 766,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 94616,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 94.99,
+   "charging_stations_count": 511,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 22318,
+   "ev_penetration_pct": 4.5
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.91,
+   "charging_stations_count": 2170,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 85485,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.44,
+   "charging_stations_count": 638,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 25336,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.43,
+   "charging_stations_count": 383,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 55705,
+   "ev_penetration_pct": 4.3
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.19,
+   "charging_stations_count": 1660,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 154083,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.03,
+   "charging_stations_count": 255,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 19693,
+   "ev_penetration_pct": 4.3
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.12,
+   "charging_stations_count": 255,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 19857,
+   "ev_penetration_pct": 3.2
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.7,
+   "charging_stations_count": 511,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 43225,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.74,
+   "charging_stations_count": 894,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 83580,
+   "ev_penetration_pct": 5.0
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.53,
+   "charging_stations_count": 766,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 60380,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.72,
+   "charging_stations_count": 1149,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 70182,
+   "ev_penetration_pct": 3.7
+  },
+  {
+   "month_date": "2023-11-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.14,
+   "charging_stations_count": 383,
+   "avg_battery_cost_per_kwh_inr": 11280,
+   "ice_two_wheeler_sales": 48401,
+   "ev_penetration_pct": 3.1
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.87,
+   "charging_stations_count": 394,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 24864,
+   "ev_penetration_pct": 3.8
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.03,
+   "charging_stations_count": 197,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 24075,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.2,
+   "charging_stations_count": 197,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 36419,
+   "ev_penetration_pct": 2.4
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.89,
+   "charging_stations_count": 919,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 47382,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.75,
+   "charging_stations_count": 787,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 96417,
+   "ev_penetration_pct": 4.7
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.11,
+   "charging_stations_count": 525,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 19919,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.64,
+   "charging_stations_count": 2231,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 80997,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.61,
+   "charging_stations_count": 656,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 21511,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.51,
+   "charging_stations_count": 394,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 52308,
+   "ev_penetration_pct": 4.2
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.13,
+   "charging_stations_count": 1706,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 148534,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 100.92,
+   "charging_stations_count": 262,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 18439,
+   "ev_penetration_pct": 4.0
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.11,
+   "charging_stations_count": 262,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 20403,
+   "ev_penetration_pct": 3.3
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.69,
+   "charging_stations_count": 525,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 37182,
+   "ev_penetration_pct": 5.2
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.69,
+   "charging_stations_count": 919,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 82238,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.56,
+   "charging_stations_count": 787,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 45801,
+   "ev_penetration_pct": 4.5
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.87,
+   "charging_stations_count": 1181,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 77348,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2023-12-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.47,
+   "charging_stations_count": 394,
+   "avg_battery_cost_per_kwh_inr": 11140,
+   "ice_two_wheeler_sales": 51559,
+   "ev_penetration_pct": 2.9
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.7,
+   "charging_stations_count": 405,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 24801,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 97.89,
+   "charging_stations_count": 202,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 24014,
+   "ev_penetration_pct": 4.5
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.33,
+   "charging_stations_count": 202,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 32567,
+   "ev_penetration_pct": 2.4
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.84,
+   "charging_stations_count": 944,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 46273,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.56,
+   "charging_stations_count": 809,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 87594,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 94.84,
+   "charging_stations_count": 540,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 23037,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.76,
+   "charging_stations_count": 2293,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 89931,
+   "ev_penetration_pct": 7.3
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.46,
+   "charging_stations_count": 675,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 23549,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.66,
+   "charging_stations_count": 405,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 50225,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.18,
+   "charging_stations_count": 1754,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 128580,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 100.91,
+   "charging_stations_count": 270,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 24614,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.02,
+   "charging_stations_count": 270,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 15773,
+   "ev_penetration_pct": 3.4
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.45,
+   "charging_stations_count": 540,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 43498,
+   "ev_penetration_pct": 5.8
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.76,
+   "charging_stations_count": 944,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 98611,
+   "ev_penetration_pct": 4.7
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.37,
+   "charging_stations_count": 809,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 39400,
+   "ev_penetration_pct": 5.2
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.87,
+   "charging_stations_count": 1214,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 66364,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2024-01-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.43,
+   "charging_stations_count": 405,
+   "avg_battery_cost_per_kwh_inr": 10740,
+   "ice_two_wheeler_sales": 39651,
+   "ev_penetration_pct": 3.8
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.95,
+   "charging_stations_count": 416,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 23151,
+   "ev_penetration_pct": 3.8
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.27,
+   "charging_stations_count": 208,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 26034,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.2,
+   "charging_stations_count": 208,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 40811,
+   "ev_penetration_pct": 2.6
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.54,
+   "charging_stations_count": 971,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 50245,
+   "ev_penetration_pct": 6.3
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.44,
+   "charging_stations_count": 832,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 88097,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.03,
+   "charging_stations_count": 555,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 21739,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.94,
+   "charging_stations_count": 2358,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 83365,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.47,
+   "charging_stations_count": 693,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 20338,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.72,
+   "charging_stations_count": 416,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 51048,
+   "ev_penetration_pct": 4.6
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.02,
+   "charging_stations_count": 1803,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 153145,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.17,
+   "charging_stations_count": 277,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 19674,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.06,
+   "charging_stations_count": 277,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 18252,
+   "ev_penetration_pct": 3.5
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.8,
+   "charging_stations_count": 555,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 42220,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.85,
+   "charging_stations_count": 971,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 78977,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.53,
+   "charging_stations_count": 832,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 40584,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.9,
+   "charging_stations_count": 1248,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 59116,
+   "ev_penetration_pct": 4.5
+  },
+  {
+   "month_date": "2024-02-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.51,
+   "charging_stations_count": 416,
+   "avg_battery_cost_per_kwh_inr": 10840,
+   "ice_two_wheeler_sales": 37822,
+   "ev_penetration_pct": 3.4
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.88,
+   "charging_stations_count": 428,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 29448,
+   "ev_penetration_pct": 4.2
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 97.91,
+   "charging_stations_count": 214,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 27349,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.28,
+   "charging_stations_count": 214,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 46515,
+   "ev_penetration_pct": 2.6
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.86,
+   "charging_stations_count": 998,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 59061,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.48,
+   "charging_stations_count": 855,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 108496,
+   "ev_penetration_pct": 5.2
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.11,
+   "charging_stations_count": 570,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 30567,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.77,
+   "charging_stations_count": 2424,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 112623,
+   "ev_penetration_pct": 8.3
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.33,
+   "charging_stations_count": 713,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 32764,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.49,
+   "charging_stations_count": 428,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 73801,
+   "ev_penetration_pct": 4.7
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 103.99,
+   "charging_stations_count": 1853,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 163136,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.21,
+   "charging_stations_count": 285,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 26461,
+   "ev_penetration_pct": 4.6
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.1,
+   "charging_stations_count": 285,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 24161,
+   "ev_penetration_pct": 4.0
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.78,
+   "charging_stations_count": 570,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 55309,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.03,
+   "charging_stations_count": 998,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 118270,
+   "ev_penetration_pct": 5.2
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.62,
+   "charging_stations_count": 855,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 64169,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.9,
+   "charging_stations_count": 1283,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 85260,
+   "ev_penetration_pct": 4.5
+  },
+  {
+   "month_date": "2024-03-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.58,
+   "charging_stations_count": 428,
+   "avg_battery_cost_per_kwh_inr": 10730,
+   "ice_two_wheeler_sales": 56669,
+   "ev_penetration_pct": 3.6
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.56,
+   "charging_stations_count": 440,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 22660,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.08,
+   "charging_stations_count": 220,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 17887,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.3,
+   "charging_stations_count": 220,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 31154,
+   "ev_penetration_pct": 2.6
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.66,
+   "charging_stations_count": 1026,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 34186,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.64,
+   "charging_stations_count": 879,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 89639,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.09,
+   "charging_stations_count": 586,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 23120,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.12,
+   "charging_stations_count": 2492,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 66992,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.64,
+   "charging_stations_count": 733,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 19058,
+   "ev_penetration_pct": 6.6
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.58,
+   "charging_stations_count": 440,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 40423,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.0,
+   "charging_stations_count": 1905,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 105736,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 100.97,
+   "charging_stations_count": 293,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 17253,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 97.99,
+   "charging_stations_count": 293,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 16362,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.93,
+   "charging_stations_count": 586,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 33813,
+   "ev_penetration_pct": 6.3
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.75,
+   "charging_stations_count": 1026,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 65259,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.66,
+   "charging_stations_count": 879,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 36863,
+   "ev_penetration_pct": 5.8
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.83,
+   "charging_stations_count": 1319,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 52590,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2024-04-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.56,
+   "charging_stations_count": 440,
+   "avg_battery_cost_per_kwh_inr": 10790,
+   "ice_two_wheeler_sales": 36344,
+   "ev_penetration_pct": 3.5
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.71,
+   "charging_stations_count": 452,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 22514,
+   "ev_penetration_pct": 4.6
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.21,
+   "charging_stations_count": 226,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 18415,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.14,
+   "charging_stations_count": 226,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 41776,
+   "ev_penetration_pct": 2.9
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.84,
+   "charging_stations_count": 1055,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 44974,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.65,
+   "charging_stations_count": 904,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 89267,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.36,
+   "charging_stations_count": 603,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 20294,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.01,
+   "charging_stations_count": 2561,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 73327,
+   "ev_penetration_pct": 9.1
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.59,
+   "charging_stations_count": 753,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 26437,
+   "ev_penetration_pct": 6.3
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.61,
+   "charging_stations_count": 452,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 54630,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.15,
+   "charging_stations_count": 1959,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 130795,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.03,
+   "charging_stations_count": 301,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 19950,
+   "ev_penetration_pct": 4.7
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.1,
+   "charging_stations_count": 301,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 21002,
+   "ev_penetration_pct": 3.6
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.07,
+   "charging_stations_count": 603,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 42771,
+   "ev_penetration_pct": 6.6
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.03,
+   "charging_stations_count": 1055,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 77975,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.42,
+   "charging_stations_count": 904,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 47906,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.79,
+   "charging_stations_count": 1356,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 76328,
+   "ev_penetration_pct": 4.5
+  },
+  {
+   "month_date": "2024-05-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.61,
+   "charging_stations_count": 452,
+   "avg_battery_cost_per_kwh_inr": 10770,
+   "ice_two_wheeler_sales": 49081,
+   "ev_penetration_pct": 4.0
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.92,
+   "charging_stations_count": 465,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 23997,
+   "ev_penetration_pct": 5.0
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.04,
+   "charging_stations_count": 232,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 21841,
+   "ev_penetration_pct": 5.0
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.44,
+   "charging_stations_count": 232,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 41649,
+   "ev_penetration_pct": 2.8
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.78,
+   "charging_stations_count": 1084,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 42516,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.56,
+   "charging_stations_count": 929,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 85570,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.17,
+   "charging_stations_count": 620,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 26893,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.03,
+   "charging_stations_count": 2633,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 61470,
+   "ev_penetration_pct": 9.7
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.62,
+   "charging_stations_count": 774,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 20359,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.49,
+   "charging_stations_count": 465,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 52736,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.32,
+   "charging_stations_count": 2013,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 124193,
+   "ev_penetration_pct": 7.2
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.13,
+   "charging_stations_count": 310,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 20570,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.08,
+   "charging_stations_count": 310,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 19447,
+   "ev_penetration_pct": 3.8
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.82,
+   "charging_stations_count": 620,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 45796,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.69,
+   "charging_stations_count": 1084,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 79718,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.47,
+   "charging_stations_count": 929,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 44366,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.8,
+   "charging_stations_count": 1394,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 58242,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-06-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.41,
+   "charging_stations_count": 465,
+   "avg_battery_cost_per_kwh_inr": 10720,
+   "ice_two_wheeler_sales": 42739,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.7,
+   "charging_stations_count": 478,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 22963,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.28,
+   "charging_stations_count": 239,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 21447,
+   "ev_penetration_pct": 5.2
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.21,
+   "charging_stations_count": 239,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 36161,
+   "ev_penetration_pct": 3.0
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.85,
+   "charging_stations_count": 1115,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 42251,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.52,
+   "charging_stations_count": 955,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 90778,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.2,
+   "charging_stations_count": 637,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 22870,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.06,
+   "charging_stations_count": 2707,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 84741,
+   "ev_penetration_pct": 8.9
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.67,
+   "charging_stations_count": 796,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 20757,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.78,
+   "charging_stations_count": 478,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 66153,
+   "ev_penetration_pct": 4.7
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.08,
+   "charging_stations_count": 2070,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 140781,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.27,
+   "charging_stations_count": 318,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 19718,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 97.99,
+   "charging_stations_count": 318,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 22423,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.91,
+   "charging_stations_count": 637,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 43058,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.11,
+   "charging_stations_count": 1115,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 86618,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.6,
+   "charging_stations_count": 955,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 50317,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.87,
+   "charging_stations_count": 1433,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 62241,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2024-07-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.62,
+   "charging_stations_count": 478,
+   "avg_battery_cost_per_kwh_inr": 10520,
+   "ice_two_wheeler_sales": 50132,
+   "ev_penetration_pct": 3.8
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.95,
+   "charging_stations_count": 491,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 23351,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.0,
+   "charging_stations_count": 246,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 19390,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.44,
+   "charging_stations_count": 246,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 39922,
+   "ev_penetration_pct": 2.9
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.86,
+   "charging_stations_count": 1146,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 54048,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.85,
+   "charging_stations_count": 982,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 77988,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.01,
+   "charging_stations_count": 655,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 24520,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.97,
+   "charging_stations_count": 2783,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 68129,
+   "ev_penetration_pct": 10.0
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.61,
+   "charging_stations_count": 818,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 25108,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.76,
+   "charging_stations_count": 491,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 61256,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.24,
+   "charging_stations_count": 2128,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 139316,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.14,
+   "charging_stations_count": 327,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 21725,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.19,
+   "charging_stations_count": 327,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 20041,
+   "ev_penetration_pct": 4.2
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.92,
+   "charging_stations_count": 655,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 45666,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.97,
+   "charging_stations_count": 1146,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 88875,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.76,
+   "charging_stations_count": 982,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 40812,
+   "ev_penetration_pct": 6.3
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.92,
+   "charging_stations_count": 1473,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 66345,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2024-08-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.58,
+   "charging_stations_count": 491,
+   "avg_battery_cost_per_kwh_inr": 10280,
+   "ice_two_wheeler_sales": 40262,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.09,
+   "charging_stations_count": 505,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 25257,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.1,
+   "charging_stations_count": 252,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 21021,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.39,
+   "charging_stations_count": 252,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 45639,
+   "ev_penetration_pct": 3.2
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.92,
+   "charging_stations_count": 1178,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 52395,
+   "ev_penetration_pct": 8.2
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.66,
+   "charging_stations_count": 1010,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 91912,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.17,
+   "charging_stations_count": 673,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 23932,
+   "ev_penetration_pct": 6.9
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.98,
+   "charging_stations_count": 2860,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 96515,
+   "ev_penetration_pct": 9.7
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.74,
+   "charging_stations_count": 841,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 26584,
+   "ev_penetration_pct": 7.8
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.78,
+   "charging_stations_count": 505,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 55799,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.06,
+   "charging_stations_count": 2187,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 151360,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.1,
+   "charging_stations_count": 337,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 27062,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.18,
+   "charging_stations_count": 337,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 24252,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.93,
+   "charging_stations_count": 673,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 42246,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.03,
+   "charging_stations_count": 1178,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 82716,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.69,
+   "charging_stations_count": 1010,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 57499,
+   "ev_penetration_pct": 6.3
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.74,
+   "charging_stations_count": 1514,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 62500,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2024-09-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.6,
+   "charging_stations_count": 505,
+   "avg_battery_cost_per_kwh_inr": 10190,
+   "ice_two_wheeler_sales": 45435,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.91,
+   "charging_stations_count": 519,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 29946,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 97.93,
+   "charging_stations_count": 259,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 27235,
+   "ev_penetration_pct": 5.8
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.39,
+   "charging_stations_count": 259,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 43617,
+   "ev_penetration_pct": 3.7
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.85,
+   "charging_stations_count": 1211,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 56432,
+   "ev_penetration_pct": 8.2
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.7,
+   "charging_stations_count": 1038,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 113025,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.11,
+   "charging_stations_count": 692,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 33901,
+   "ev_penetration_pct": 6.9
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.9,
+   "charging_stations_count": 2941,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 115645,
+   "ev_penetration_pct": 10.0
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.61,
+   "charging_stations_count": 865,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 29664,
+   "ev_penetration_pct": 8.1
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.72,
+   "charging_stations_count": 519,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 63210,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.08,
+   "charging_stations_count": 2249,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 188302,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.34,
+   "charging_stations_count": 346,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 30792,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.04,
+   "charging_stations_count": 346,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 23609,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.91,
+   "charging_stations_count": 692,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 51133,
+   "ev_penetration_pct": 8.1
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.01,
+   "charging_stations_count": 1211,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 100139,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.8,
+   "charging_stations_count": 1038,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 57990,
+   "ev_penetration_pct": 6.9
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.87,
+   "charging_stations_count": 1557,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 73033,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2024-10-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.79,
+   "charging_stations_count": 519,
+   "avg_battery_cost_per_kwh_inr": 10120,
+   "ice_two_wheeler_sales": 58038,
+   "ev_penetration_pct": 4.6
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.13,
+   "charging_stations_count": 533,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 26945,
+   "ev_penetration_pct": 5.8
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.35,
+   "charging_stations_count": 267,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 25765,
+   "ev_penetration_pct": 5.9
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.46,
+   "charging_stations_count": 267,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 43822,
+   "ev_penetration_pct": 3.4
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.77,
+   "charging_stations_count": 1245,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 51369,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.66,
+   "charging_stations_count": 1067,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 102769,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.51,
+   "charging_stations_count": 711,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 23563,
+   "ev_penetration_pct": 7.3
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.15,
+   "charging_stations_count": 3023,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 90505,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.74,
+   "charging_stations_count": 889,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 25292,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.86,
+   "charging_stations_count": 533,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 63909,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.35,
+   "charging_stations_count": 2312,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 152687,
+   "ev_penetration_pct": 8.2
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.31,
+   "charging_stations_count": 356,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 22317,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.14,
+   "charging_stations_count": 356,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 23816,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.0,
+   "charging_stations_count": 711,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 40191,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.15,
+   "charging_stations_count": 1245,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 91582,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.42,
+   "charging_stations_count": 1067,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 49186,
+   "ev_penetration_pct": 6.9
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.92,
+   "charging_stations_count": 1600,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 69169,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2024-11-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.59,
+   "charging_stations_count": 533,
+   "avg_battery_cost_per_kwh_inr": 10150,
+   "ice_two_wheeler_sales": 48039,
+   "ev_penetration_pct": 5.0
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.14,
+   "charging_stations_count": 548,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 28406,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.11,
+   "charging_stations_count": 274,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 22055,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.56,
+   "charging_stations_count": 274,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 46592,
+   "ev_penetration_pct": 3.5
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.83,
+   "charging_stations_count": 1280,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 45918,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.91,
+   "charging_stations_count": 1097,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 87137,
+   "ev_penetration_pct": 7.3
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.2,
+   "charging_stations_count": 731,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 20927,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.22,
+   "charging_stations_count": 3108,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 81158,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.75,
+   "charging_stations_count": 914,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 22147,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.89,
+   "charging_stations_count": 548,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 59890,
+   "ev_penetration_pct": 6.6
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.19,
+   "charging_stations_count": 2376,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 140621,
+   "ev_penetration_pct": 9.0
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.18,
+   "charging_stations_count": 366,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 19506,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.24,
+   "charging_stations_count": 366,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 23763,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.11,
+   "charging_stations_count": 731,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 41327,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.11,
+   "charging_stations_count": 1280,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 76661,
+   "ev_penetration_pct": 7.9
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.65,
+   "charging_stations_count": 1097,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 59033,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.96,
+   "charging_stations_count": 1645,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 70523,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2024-12-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.59,
+   "charging_stations_count": 548,
+   "avg_battery_cost_per_kwh_inr": 10130,
+   "ice_two_wheeler_sales": 41347,
+   "ev_penetration_pct": 4.8
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.0,
+   "charging_stations_count": 564,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 25880,
+   "ev_penetration_pct": 5.4
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.19,
+   "charging_stations_count": 282,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 22891,
+   "ev_penetration_pct": 6.0
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.59,
+   "charging_stations_count": 282,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 34802,
+   "ev_penetration_pct": 3.6
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.08,
+   "charging_stations_count": 1315,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 35857,
+   "ev_penetration_pct": 10.5
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.9,
+   "charging_stations_count": 1127,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 81763,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.28,
+   "charging_stations_count": 752,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 26127,
+   "ev_penetration_pct": 6.3
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.16,
+   "charging_stations_count": 3195,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 82969,
+   "ev_penetration_pct": 11.0
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.6,
+   "charging_stations_count": 940,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 23352,
+   "ev_penetration_pct": 8.5
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.94,
+   "charging_stations_count": 564,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 45224,
+   "ev_penetration_pct": 6.9
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.21,
+   "charging_stations_count": 2443,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 132250,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.2,
+   "charging_stations_count": 376,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 19911,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 97.93,
+   "charging_stations_count": 376,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 19110,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.89,
+   "charging_stations_count": 752,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 33368,
+   "ev_penetration_pct": 8.6
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.28,
+   "charging_stations_count": 1315,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 77638,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.76,
+   "charging_stations_count": 1127,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 47180,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.93,
+   "charging_stations_count": 1691,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 57282,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2025-01-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.54,
+   "charging_stations_count": 564,
+   "avg_battery_cost_per_kwh_inr": 9790,
+   "ice_two_wheeler_sales": 36976,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.03,
+   "charging_stations_count": 580,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 25865,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.38,
+   "charging_stations_count": 290,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 21536,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.46,
+   "charging_stations_count": 290,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 35543,
+   "ev_penetration_pct": 3.8
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.19,
+   "charging_stations_count": 1352,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 40375,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.66,
+   "charging_stations_count": 1159,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 85785,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.43,
+   "charging_stations_count": 773,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 29274,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.17,
+   "charging_stations_count": 3284,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 71991,
+   "ev_penetration_pct": 12.6
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.68,
+   "charging_stations_count": 966,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 22975,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.8,
+   "charging_stations_count": 580,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 59911,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.55,
+   "charging_stations_count": 2511,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 140909,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.44,
+   "charging_stations_count": 386,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 23063,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.32,
+   "charging_stations_count": 386,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 19351,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.24,
+   "charging_stations_count": 773,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 44002,
+   "ev_penetration_pct": 9.0
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.89,
+   "charging_stations_count": 1352,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 80424,
+   "ev_penetration_pct": 8.6
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.75,
+   "charging_stations_count": 1159,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 50564,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.08,
+   "charging_stations_count": 1739,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 66603,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2025-02-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.68,
+   "charging_stations_count": 580,
+   "avg_battery_cost_per_kwh_inr": 9900,
+   "ice_two_wheeler_sales": 56080,
+   "ev_penetration_pct": 4.7
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.07,
+   "charging_stations_count": 596,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 25818,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.35,
+   "charging_stations_count": 298,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 23474,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.52,
+   "charging_stations_count": 298,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 54065,
+   "ev_penetration_pct": 3.4
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.03,
+   "charging_stations_count": 1390,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 44840,
+   "ev_penetration_pct": 10.5
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.79,
+   "charging_stations_count": 1192,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 98429,
+   "ev_penetration_pct": 8.1
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.38,
+   "charging_stations_count": 794,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 28954,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.12,
+   "charging_stations_count": 3376,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 84228,
+   "ev_penetration_pct": 12.2
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.77,
+   "charging_stations_count": 993,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 29919,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.88,
+   "charging_stations_count": 596,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 62901,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.34,
+   "charging_stations_count": 2582,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 151650,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.17,
+   "charging_stations_count": 397,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 28131,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.35,
+   "charging_stations_count": 397,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 23409,
+   "ev_penetration_pct": 5.4
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.1,
+   "charging_stations_count": 794,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 50980,
+   "ev_penetration_pct": 9.7
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.01,
+   "charging_stations_count": 1390,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 93605,
+   "ev_penetration_pct": 8.9
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.52,
+   "charging_stations_count": 1192,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 66016,
+   "ev_penetration_pct": 7.2
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.99,
+   "charging_stations_count": 1787,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 72172,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2025-03-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.87,
+   "charging_stations_count": 596,
+   "avg_battery_cost_per_kwh_inr": 9840,
+   "ice_two_wheeler_sales": 54285,
+   "ev_penetration_pct": 5.2
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.13,
+   "charging_stations_count": 612,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 19180,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.45,
+   "charging_stations_count": 306,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 15996,
+   "ev_penetration_pct": 6.9
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.45,
+   "charging_stations_count": 306,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 29881,
+   "ev_penetration_pct": 3.9
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.12,
+   "charging_stations_count": 1429,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 45465,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.71,
+   "charging_stations_count": 1225,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 62684,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.15,
+   "charging_stations_count": 817,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 20224,
+   "ev_penetration_pct": 8.3
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.28,
+   "charging_stations_count": 3470,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 56116,
+   "ev_penetration_pct": 13.5
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.8,
+   "charging_stations_count": 1021,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 21606,
+   "ev_penetration_pct": 9.8
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.82,
+   "charging_stations_count": 612,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 43835,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.35,
+   "charging_stations_count": 2654,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 125541,
+   "ev_penetration_pct": 9.0
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.31,
+   "charging_stations_count": 408,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 15900,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.41,
+   "charging_stations_count": 408,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 19315,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.09,
+   "charging_stations_count": 817,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 35804,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.98,
+   "charging_stations_count": 1429,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 75748,
+   "ev_penetration_pct": 8.7
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.9,
+   "charging_stations_count": 1225,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 49912,
+   "ev_penetration_pct": 7.3
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.98,
+   "charging_stations_count": 1837,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 61222,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2025-04-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.56,
+   "charging_stations_count": 612,
+   "avg_battery_cost_per_kwh_inr": 9710,
+   "ice_two_wheeler_sales": 37044,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.91,
+   "charging_stations_count": 630,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 22401,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.42,
+   "charging_stations_count": 315,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 18361,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.4,
+   "charging_stations_count": 315,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 37907,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.16,
+   "charging_stations_count": 1469,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 45706,
+   "ev_penetration_pct": 11.0
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.06,
+   "charging_stations_count": 1259,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 92979,
+   "ev_penetration_pct": 8.6
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.42,
+   "charging_stations_count": 839,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 24395,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 102.98,
+   "charging_stations_count": 3568,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 87545,
+   "ev_penetration_pct": 11.8
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.92,
+   "charging_stations_count": 1049,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 20124,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.84,
+   "charging_stations_count": 630,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 49911,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.35,
+   "charging_stations_count": 2728,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 135454,
+   "ev_penetration_pct": 9.8
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.42,
+   "charging_stations_count": 420,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 18714,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.28,
+   "charging_stations_count": 420,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 21488,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 104.81,
+   "charging_stations_count": 839,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 43348,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.25,
+   "charging_stations_count": 1469,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 82315,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.83,
+   "charging_stations_count": 1259,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 46233,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.89,
+   "charging_stations_count": 1889,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 64948,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2025-05-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.81,
+   "charging_stations_count": 630,
+   "avg_battery_cost_per_kwh_inr": 9850,
+   "ice_two_wheeler_sales": 35972,
+   "ev_penetration_pct": 6.0
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.1,
+   "charging_stations_count": 647,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 21676,
+   "ev_penetration_pct": 6.7
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.47,
+   "charging_stations_count": 324,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 16408,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.71,
+   "charging_stations_count": 324,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 37193,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.9,
+   "charging_stations_count": 1510,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 39425,
+   "ev_penetration_pct": 10.4
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.91,
+   "charging_stations_count": 1294,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 86602,
+   "ev_penetration_pct": 8.2
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.45,
+   "charging_stations_count": 863,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 20080,
+   "ev_penetration_pct": 8.3
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.16,
+   "charging_stations_count": 3668,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 82041,
+   "ev_penetration_pct": 13.5
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.86,
+   "charging_stations_count": 1079,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 19423,
+   "ev_penetration_pct": 10.7
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.02,
+   "charging_stations_count": 647,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 49781,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.45,
+   "charging_stations_count": 2805,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 123685,
+   "ev_penetration_pct": 9.9
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.4,
+   "charging_stations_count": 431,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 20043,
+   "ev_penetration_pct": 7.8
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.2,
+   "charging_stations_count": 431,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 17789,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.1,
+   "charging_stations_count": 863,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 43592,
+   "ev_penetration_pct": 10.2
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 100.98,
+   "charging_stations_count": 1510,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 66442,
+   "ev_penetration_pct": 10.1
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.75,
+   "charging_stations_count": 1294,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 43219,
+   "ev_penetration_pct": 8.1
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.97,
+   "charging_stations_count": 1942,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 52815,
+   "ev_penetration_pct": 8.3
+  },
+  {
+   "month_date": "2025-06-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.5,
+   "charging_stations_count": 647,
+   "avg_battery_cost_per_kwh_inr": 9560,
+   "ice_two_wheeler_sales": 29439,
+   "ev_penetration_pct": 6.6
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.94,
+   "charging_stations_count": 665,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 27296,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.33,
+   "charging_stations_count": 333,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 20233,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.49,
+   "charging_stations_count": 333,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 34231,
+   "ev_penetration_pct": 4.6
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.85,
+   "charging_stations_count": 1552,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 36737,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.84,
+   "charging_stations_count": 1331,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 79345,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.36,
+   "charging_stations_count": 887,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 21846,
+   "ev_penetration_pct": 8.7
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.23,
+   "charging_stations_count": 3770,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 74544,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.92,
+   "charging_stations_count": 1109,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 27862,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.93,
+   "charging_stations_count": 665,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 55767,
+   "ev_penetration_pct": 7.2
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.33,
+   "charging_stations_count": 2883,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 145200,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.52,
+   "charging_stations_count": 444,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 20136,
+   "ev_penetration_pct": 7.8
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.47,
+   "charging_stations_count": 444,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 23302,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.0,
+   "charging_stations_count": 887,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 35740,
+   "ev_penetration_pct": 10.4
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.49,
+   "charging_stations_count": 1552,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 87878,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.97,
+   "charging_stations_count": 1331,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 44971,
+   "ev_penetration_pct": 8.6
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.11,
+   "charging_stations_count": 1996,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 57171,
+   "ev_penetration_pct": 7.9
+  },
+  {
+   "month_date": "2025-07-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.74,
+   "charging_stations_count": 665,
+   "avg_battery_cost_per_kwh_inr": 9440,
+   "ice_two_wheeler_sales": 37741,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.12,
+   "charging_stations_count": 684,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 23386,
+   "ev_penetration_pct": 6.3
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.39,
+   "charging_stations_count": 342,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 20533,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.55,
+   "charging_stations_count": 342,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 37067,
+   "ev_penetration_pct": 4.1
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.09,
+   "charging_stations_count": 1596,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 38644,
+   "ev_penetration_pct": 12.0
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.86,
+   "charging_stations_count": 1368,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 87966,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.45,
+   "charging_stations_count": 912,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 19764,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.27,
+   "charging_stations_count": 3876,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 76393,
+   "ev_penetration_pct": 13.3
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.9,
+   "charging_stations_count": 1140,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 18637,
+   "ev_penetration_pct": 10.8
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.93,
+   "charging_stations_count": 684,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 49749,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.44,
+   "charging_stations_count": 2964,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 133005,
+   "ev_penetration_pct": 10.5
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.22,
+   "charging_stations_count": 456,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 20413,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.25,
+   "charging_stations_count": 456,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 19478,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.21,
+   "charging_stations_count": 912,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 36396,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.23,
+   "charging_stations_count": 1596,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 82555,
+   "ev_penetration_pct": 9.9
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.64,
+   "charging_stations_count": 1368,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 43101,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.11,
+   "charging_stations_count": 2052,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 62214,
+   "ev_penetration_pct": 7.8
+  },
+  {
+   "month_date": "2025-08-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.9,
+   "charging_stations_count": 684,
+   "avg_battery_cost_per_kwh_inr": 9410,
+   "ice_two_wheeler_sales": 37229,
+   "ev_penetration_pct": 6.6
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.16,
+   "charging_stations_count": 703,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 23232,
+   "ev_penetration_pct": 7.3
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.51,
+   "charging_stations_count": 352,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 20623,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.71,
+   "charging_stations_count": 352,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 43610,
+   "ev_penetration_pct": 4.6
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.89,
+   "charging_stations_count": 1641,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 28718,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.98,
+   "charging_stations_count": 1406,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 93611,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.43,
+   "charging_stations_count": 937,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 25653,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.38,
+   "charging_stations_count": 3984,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 82899,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.66,
+   "charging_stations_count": 1172,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 20377,
+   "ev_penetration_pct": 11.0
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.04,
+   "charging_stations_count": 703,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 49512,
+   "ev_penetration_pct": 8.1
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.59,
+   "charging_stations_count": 3047,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 132785,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.45,
+   "charging_stations_count": 469,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 23228,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.5,
+   "charging_stations_count": 469,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 18388,
+   "ev_penetration_pct": 6.9
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.28,
+   "charging_stations_count": 937,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 47067,
+   "ev_penetration_pct": 9.9
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.39,
+   "charging_stations_count": 1641,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 82740,
+   "ev_penetration_pct": 10.7
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.81,
+   "charging_stations_count": 1406,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 43697,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 94.87,
+   "charging_stations_count": 2109,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 67402,
+   "ev_penetration_pct": 8.1
+  },
+  {
+   "month_date": "2025-09-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.8,
+   "charging_stations_count": 703,
+   "avg_battery_cost_per_kwh_inr": 9240,
+   "ice_two_wheeler_sales": 49499,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 109.99,
+   "charging_stations_count": 723,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 26389,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.53,
+   "charging_stations_count": 361,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 24634,
+   "ev_penetration_pct": 8.7
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.52,
+   "charging_stations_count": 361,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 54681,
+   "ev_penetration_pct": 4.3
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.1,
+   "charging_stations_count": 1687,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 52090,
+   "ev_penetration_pct": 12.4
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.91,
+   "charging_stations_count": 1446,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 113722,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.27,
+   "charging_stations_count": 964,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 29044,
+   "ev_penetration_pct": 9.4
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.35,
+   "charging_stations_count": 4096,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 93467,
+   "ev_penetration_pct": 15.8
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.98,
+   "charging_stations_count": 1205,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 32734,
+   "ev_penetration_pct": 9.7
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.07,
+   "charging_stations_count": 723,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 67529,
+   "ev_penetration_pct": 8.9
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.44,
+   "charging_stations_count": 3132,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 164049,
+   "ev_penetration_pct": 11.5
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.5,
+   "charging_stations_count": 482,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 24429,
+   "ev_penetration_pct": 8.2
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.37,
+   "charging_stations_count": 482,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 26805,
+   "ev_penetration_pct": 6.2
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.32,
+   "charging_stations_count": 964,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 47635,
+   "ev_penetration_pct": 11.8
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.15,
+   "charging_stations_count": 1687,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 101741,
+   "ev_penetration_pct": 10.1
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 108.0,
+   "charging_stations_count": 1446,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 57750,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.25,
+   "charging_stations_count": 2168,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 91484,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2025-10-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.74,
+   "charging_stations_count": 723,
+   "avg_battery_cost_per_kwh_inr": 9120,
+   "ice_two_wheeler_sales": 47880,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.07,
+   "charging_stations_count": 743,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 31497,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.58,
+   "charging_stations_count": 372,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 25137,
+   "ev_penetration_pct": 8.5
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.76,
+   "charging_stations_count": 372,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 46511,
+   "ev_penetration_pct": 4.4
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 94.98,
+   "charging_stations_count": 1734,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 51073,
+   "ev_penetration_pct": 11.2
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.14,
+   "charging_stations_count": 1486,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 99782,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.39,
+   "charging_stations_count": 991,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 25225,
+   "ev_penetration_pct": 9.9
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.41,
+   "charging_stations_count": 4211,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 77803,
+   "ev_penetration_pct": 16.0
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.91,
+   "charging_stations_count": 1238,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 24553,
+   "ev_penetration_pct": 10.8
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.92,
+   "charging_stations_count": 743,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 58113,
+   "ev_penetration_pct": 8.6
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.21,
+   "charging_stations_count": 3220,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 148076,
+   "ev_penetration_pct": 11.1
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.52,
+   "charging_stations_count": 495,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 24099,
+   "ev_penetration_pct": 8.2
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.35,
+   "charging_stations_count": 495,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 27278,
+   "ev_penetration_pct": 6.4
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.18,
+   "charging_stations_count": 991,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 48455,
+   "ev_penetration_pct": 11.0
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.31,
+   "charging_stations_count": 1734,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 100141,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.96,
+   "charging_stations_count": 1486,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 54848,
+   "ev_penetration_pct": 9.1
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.07,
+   "charging_stations_count": 2229,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 69777,
+   "ev_penetration_pct": 7.9
+  },
+  {
+   "month_date": "2025-11-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.86,
+   "charging_stations_count": 743,
+   "avg_battery_cost_per_kwh_inr": 9160,
+   "ice_two_wheeler_sales": 46352,
+   "ev_penetration_pct": 6.8
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.2,
+   "charging_stations_count": 764,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 20334,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.39,
+   "charging_stations_count": 382,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 20173,
+   "ev_penetration_pct": 9.1
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.62,
+   "charging_stations_count": 382,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 35235,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.1,
+   "charging_stations_count": 1782,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 53791,
+   "ev_penetration_pct": 12.2
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.86,
+   "charging_stations_count": 1528,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 97099,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.48,
+   "charging_stations_count": 1018,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 23131,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.56,
+   "charging_stations_count": 4328,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 68665,
+   "ev_penetration_pct": 16.0
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.02,
+   "charging_stations_count": 1273,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 24842,
+   "ev_penetration_pct": 11.1
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.95,
+   "charging_stations_count": 764,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 44266,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.44,
+   "charging_stations_count": 3310,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 133344,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.57,
+   "charging_stations_count": 509,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 19858,
+   "ev_penetration_pct": 8.5
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.53,
+   "charging_stations_count": 509,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 21583,
+   "ev_penetration_pct": 6.6
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.21,
+   "charging_stations_count": 1018,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 35109,
+   "ev_penetration_pct": 11.8
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.38,
+   "charging_stations_count": 1782,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 86763,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.91,
+   "charging_stations_count": 1528,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 43096,
+   "ev_penetration_pct": 9.0
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.07,
+   "charging_stations_count": 2292,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 57759,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2025-12-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.05,
+   "charging_stations_count": 764,
+   "avg_battery_cost_per_kwh_inr": 9130,
+   "ice_two_wheeler_sales": 41357,
+   "ev_penetration_pct": 7.3
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.53,
+   "charging_stations_count": 785,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 21372,
+   "ev_penetration_pct": 8.3
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.37,
+   "charging_stations_count": 393,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 20113,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.61,
+   "charging_stations_count": 393,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 41009,
+   "ev_penetration_pct": 4.9
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.1,
+   "charging_stations_count": 1832,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 36317,
+   "ev_penetration_pct": 13.2
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.84,
+   "charging_stations_count": 1570,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 70981,
+   "ev_penetration_pct": 10.1
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.42,
+   "charging_stations_count": 1047,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 21628,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.6,
+   "charging_stations_count": 4450,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 71040,
+   "ev_penetration_pct": 15.8
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 107.97,
+   "charging_stations_count": 1309,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 20120,
+   "ev_penetration_pct": 12.4
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.14,
+   "charging_stations_count": 785,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 48212,
+   "ev_penetration_pct": 8.3
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.63,
+   "charging_stations_count": 3403,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 141337,
+   "ev_penetration_pct": 10.8
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.39,
+   "charging_stations_count": 523,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 18774,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.64,
+   "charging_stations_count": 523,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 20718,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.3,
+   "charging_stations_count": 1047,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 34778,
+   "ev_penetration_pct": 13.1
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.24,
+   "charging_stations_count": 1832,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 83874,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.94,
+   "charging_stations_count": 1570,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 51717,
+   "ev_penetration_pct": 9.4
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.33,
+   "charging_stations_count": 2356,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 60790,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2026-01-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.13,
+   "charging_stations_count": 785,
+   "avg_battery_cost_per_kwh_inr": 8950,
+   "ice_two_wheeler_sales": 38620,
+   "ev_penetration_pct": 6.6
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.13,
+   "charging_stations_count": 807,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 19769,
+   "ev_penetration_pct": 8.6
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.37,
+   "charging_stations_count": 404,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 18891,
+   "ev_penetration_pct": 9.1
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.7,
+   "charging_stations_count": 404,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 38574,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.27,
+   "charging_stations_count": 1883,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 40985,
+   "ev_penetration_pct": 14.8
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.18,
+   "charging_stations_count": 1614,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 73552,
+   "ev_penetration_pct": 10.6
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.58,
+   "charging_stations_count": 1076,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 24155,
+   "ev_penetration_pct": 10.0
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.53,
+   "charging_stations_count": 4574,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 67468,
+   "ev_penetration_pct": 15.6
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.16,
+   "charging_stations_count": 1345,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 24380,
+   "ev_penetration_pct": 11.8
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.14,
+   "charging_stations_count": 807,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 45794,
+   "ev_penetration_pct": 8.9
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.7,
+   "charging_stations_count": 3498,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 114033,
+   "ev_penetration_pct": 11.9
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.72,
+   "charging_stations_count": 538,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 20615,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.51,
+   "charging_stations_count": 538,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 19716,
+   "ev_penetration_pct": 6.5
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.01,
+   "charging_stations_count": 1076,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 33896,
+   "ev_penetration_pct": 12.4
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.32,
+   "charging_stations_count": 1883,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 76132,
+   "ev_penetration_pct": 11.2
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.95,
+   "charging_stations_count": 1614,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 50854,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.35,
+   "charging_stations_count": 2422,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 65466,
+   "ev_penetration_pct": 8.6
+  },
+  {
+   "month_date": "2026-02-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.15,
+   "charging_stations_count": 807,
+   "avg_battery_cost_per_kwh_inr": 8960,
+   "ice_two_wheeler_sales": 35394,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.33,
+   "charging_stations_count": 830,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 30081,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.48,
+   "charging_stations_count": 415,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 23396,
+   "ev_penetration_pct": 9.1
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.69,
+   "charging_stations_count": 415,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 40213,
+   "ev_penetration_pct": 5.5
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.15,
+   "charging_stations_count": 1936,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 49232,
+   "ev_penetration_pct": 12.6
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.98,
+   "charging_stations_count": 1660,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 85606,
+   "ev_penetration_pct": 10.6
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.65,
+   "charging_stations_count": 1106,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 28736,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.63,
+   "charging_stations_count": 4702,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 84219,
+   "ev_penetration_pct": 16.7
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.1,
+   "charging_stations_count": 1383,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 24924,
+   "ev_penetration_pct": 12.7
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.07,
+   "charging_stations_count": 830,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 58367,
+   "ev_penetration_pct": 9.2
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.63,
+   "charging_stations_count": 3596,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 132834,
+   "ev_penetration_pct": 12.2
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.62,
+   "charging_stations_count": 553,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 21675,
+   "ev_penetration_pct": 9.4
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.52,
+   "charging_stations_count": 553,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 24182,
+   "ev_penetration_pct": 7.0
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.23,
+   "charging_stations_count": 1106,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 40071,
+   "ev_penetration_pct": 12.3
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.55,
+   "charging_stations_count": 1936,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 85752,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 108.11,
+   "charging_stations_count": 1660,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 50653,
+   "ev_penetration_pct": 10.5
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.14,
+   "charging_stations_count": 2489,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 63336,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2026-03-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.07,
+   "charging_stations_count": 830,
+   "avg_battery_cost_per_kwh_inr": 8790,
+   "ice_two_wheeler_sales": 48335,
+   "ev_penetration_pct": 7.1
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.23,
+   "charging_stations_count": 853,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 18684,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.55,
+   "charging_stations_count": 427,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 18687,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.84,
+   "charging_stations_count": 427,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 28418,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.11,
+   "charging_stations_count": 1990,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 33197,
+   "ev_penetration_pct": 13.7
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.22,
+   "charging_stations_count": 1706,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 83848,
+   "ev_penetration_pct": 10.2
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.58,
+   "charging_stations_count": 1137,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 21892,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.7,
+   "charging_stations_count": 4834,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 67398,
+   "ev_penetration_pct": 16.2
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.21,
+   "charging_stations_count": 1422,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 20197,
+   "ev_penetration_pct": 13.2
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.26,
+   "charging_stations_count": 853,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 38632,
+   "ev_penetration_pct": 10.6
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.77,
+   "charging_stations_count": 3697,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 147397,
+   "ev_penetration_pct": 10.8
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.65,
+   "charging_stations_count": 569,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 19323,
+   "ev_penetration_pct": 9.0
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.37,
+   "charging_stations_count": 569,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 19445,
+   "ev_penetration_pct": 7.4
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.24,
+   "charging_stations_count": 1137,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 37141,
+   "ev_penetration_pct": 13.2
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.54,
+   "charging_stations_count": 1990,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 59700,
+   "ev_penetration_pct": 12.1
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.99,
+   "charging_stations_count": 1706,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 36341,
+   "ev_penetration_pct": 10.8
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.21,
+   "charging_stations_count": 2559,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 59772,
+   "ev_penetration_pct": 9.0
+  },
+  {
+   "month_date": "2026-04-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.05,
+   "charging_stations_count": 853,
+   "avg_battery_cost_per_kwh_inr": 8860,
+   "ice_two_wheeler_sales": 35488,
+   "ev_penetration_pct": 7.7
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.31,
+   "charging_stations_count": 877,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 26739,
+   "ev_penetration_pct": 8.8
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.44,
+   "charging_stations_count": 438,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 18884,
+   "ev_penetration_pct": 10.1
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 106.0,
+   "charging_stations_count": 438,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 41284,
+   "ev_penetration_pct": 5.3
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.27,
+   "charging_stations_count": 2046,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 36114,
+   "ev_penetration_pct": 14.1
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.17,
+   "charging_stations_count": 1754,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 86994,
+   "ev_penetration_pct": 11.6
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.53,
+   "charging_stations_count": 1169,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 22334,
+   "ev_penetration_pct": 10.7
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.56,
+   "charging_stations_count": 4969,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 65772,
+   "ev_penetration_pct": 18.0
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.24,
+   "charging_stations_count": 1462,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 21643,
+   "ev_penetration_pct": 12.6
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.13,
+   "charging_stations_count": 877,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 60463,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.5,
+   "charging_stations_count": 3800,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 129787,
+   "ev_penetration_pct": 12.2
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.54,
+   "charging_stations_count": 585,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 18732,
+   "ev_penetration_pct": 10.9
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.69,
+   "charging_stations_count": 585,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 17970,
+   "ev_penetration_pct": 7.6
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.39,
+   "charging_stations_count": 1169,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 46353,
+   "ev_penetration_pct": 11.8
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.47,
+   "charging_stations_count": 2046,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 84625,
+   "ev_penetration_pct": 11.6
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 108.13,
+   "charging_stations_count": 1754,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 52788,
+   "ev_penetration_pct": 9.8
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.12,
+   "charging_stations_count": 2631,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 59002,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2026-05-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.15,
+   "charging_stations_count": 877,
+   "avg_battery_cost_per_kwh_inr": 8680,
+   "ice_two_wheeler_sales": 44203,
+   "ev_penetration_pct": 8.0
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.5,
+   "charging_stations_count": 901,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 20620,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.58,
+   "charging_stations_count": 451,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 19085,
+   "ev_penetration_pct": 9.3
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.93,
+   "charging_stations_count": 451,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 36596,
+   "ev_penetration_pct": 5.1
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.64,
+   "charging_stations_count": 2103,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 35838,
+   "ev_penetration_pct": 15.5
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 94.92,
+   "charging_stations_count": 1803,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 91075,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.75,
+   "charging_stations_count": 1202,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 19620,
+   "ev_penetration_pct": 11.1
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.37,
+   "charging_stations_count": 5108,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 57252,
+   "ev_penetration_pct": 19.3
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.1,
+   "charging_stations_count": 1502,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 22699,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 106.93,
+   "charging_stations_count": 901,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 48323,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.8,
+   "charging_stations_count": 3906,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 123779,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.65,
+   "charging_stations_count": 601,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 17238,
+   "ev_penetration_pct": 10.0
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.62,
+   "charging_stations_count": 601,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 20232,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.29,
+   "charging_stations_count": 1202,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 31503,
+   "ev_penetration_pct": 14.3
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.66,
+   "charging_stations_count": 2103,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 64255,
+   "ev_penetration_pct": 12.9
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 107.82,
+   "charging_stations_count": 1803,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 46964,
+   "ev_penetration_pct": 12.0
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.38,
+   "charging_stations_count": 2704,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 54732,
+   "ev_penetration_pct": 9.9
+  },
+  {
+   "month_date": "2026-06-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.91,
+   "charging_stations_count": 901,
+   "avg_battery_cost_per_kwh_inr": 8630,
+   "ice_two_wheeler_sales": 37520,
+   "ev_penetration_pct": 7.5
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.44,
+   "charging_stations_count": 927,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 20186,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.7,
+   "charging_stations_count": 463,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 14998,
+   "ev_penetration_pct": 10.6
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.93,
+   "charging_stations_count": 463,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 35784,
+   "ev_penetration_pct": 5.8
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.37,
+   "charging_stations_count": 2162,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 38578,
+   "ev_penetration_pct": 15.2
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.03,
+   "charging_stations_count": 1853,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 77678,
+   "ev_penetration_pct": 11.5
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.62,
+   "charging_stations_count": 1236,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 20505,
+   "ev_penetration_pct": 11.3
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.68,
+   "charging_stations_count": 5251,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 49742,
+   "ev_penetration_pct": 20.4
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.29,
+   "charging_stations_count": 1545,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 19204,
+   "ev_penetration_pct": 13.0
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.09,
+   "charging_stations_count": 927,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 48143,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.69,
+   "charging_stations_count": 4016,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 108265,
+   "ev_penetration_pct": 14.5
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.81,
+   "charging_stations_count": 618,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 19533,
+   "ev_penetration_pct": 9.8
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.59,
+   "charging_stations_count": 618,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 20775,
+   "ev_penetration_pct": 7.2
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.46,
+   "charging_stations_count": 1236,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 34732,
+   "ev_penetration_pct": 13.6
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.21,
+   "charging_stations_count": 2162,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 70215,
+   "ev_penetration_pct": 12.1
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 108.23,
+   "charging_stations_count": 1853,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 37729,
+   "ev_penetration_pct": 11.5
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.41,
+   "charging_stations_count": 2780,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 55163,
+   "ev_penetration_pct": 10.6
+  },
+  {
+   "month_date": "2026-07-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 105.96,
+   "charging_stations_count": 927,
+   "avg_battery_cost_per_kwh_inr": 8580,
+   "ice_two_wheeler_sales": 34060,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.48,
+   "charging_stations_count": 953,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 19828,
+   "ev_penetration_pct": 9.6
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.76,
+   "charging_stations_count": 476,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 17954,
+   "ev_penetration_pct": 10.3
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.82,
+   "charging_stations_count": 476,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 37444,
+   "ev_penetration_pct": 5.6
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.09,
+   "charging_stations_count": 2223,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 50494,
+   "ev_penetration_pct": 14.2
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.13,
+   "charging_stations_count": 1905,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 88165,
+   "ev_penetration_pct": 11.8
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.67,
+   "charging_stations_count": 1270,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 18850,
+   "ev_penetration_pct": 12.1
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.46,
+   "charging_stations_count": 5399,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 57039,
+   "ev_penetration_pct": 19.1
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.24,
+   "charging_stations_count": 1588,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 17456,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.03,
+   "charging_stations_count": 953,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 47010,
+   "ev_penetration_pct": 11.0
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.77,
+   "charging_stations_count": 4128,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 130466,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.66,
+   "charging_stations_count": 635,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 21151,
+   "ev_penetration_pct": 10.0
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.8,
+   "charging_stations_count": 635,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 17917,
+   "ev_penetration_pct": 8.1
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.37,
+   "charging_stations_count": 1270,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 32751,
+   "ev_penetration_pct": 13.8
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.5,
+   "charging_stations_count": 2223,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 63550,
+   "ev_penetration_pct": 13.3
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 108.4,
+   "charging_stations_count": 1905,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 41155,
+   "ev_penetration_pct": 11.7
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.27,
+   "charging_stations_count": 2858,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 56915,
+   "ev_penetration_pct": 9.9
+  },
+  {
+   "month_date": "2026-08-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.25,
+   "charging_stations_count": 953,
+   "avg_battery_cost_per_kwh_inr": 8360,
+   "ice_two_wheeler_sales": 36805,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.5,
+   "charging_stations_count": 979,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 22590,
+   "ev_penetration_pct": 9.8
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.59,
+   "charging_stations_count": 490,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 22354,
+   "ev_penetration_pct": 10.4
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.89,
+   "charging_stations_count": 490,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 37422,
+   "ev_penetration_pct": 6.1
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.35,
+   "charging_stations_count": 2285,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 43111,
+   "ev_penetration_pct": 14.3
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.12,
+   "charging_stations_count": 1959,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 81923,
+   "ev_penetration_pct": 12.5
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.55,
+   "charging_stations_count": 1306,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 23062,
+   "ev_penetration_pct": 11.2
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.82,
+   "charging_stations_count": 5550,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 64416,
+   "ev_penetration_pct": 18.7
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.1,
+   "charging_stations_count": 1632,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 19685,
+   "ev_penetration_pct": 14.9
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.36,
+   "charging_stations_count": 979,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 49057,
+   "ev_penetration_pct": 11.0
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.36,
+   "charging_stations_count": 4244,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 137296,
+   "ev_penetration_pct": 13.2
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.71,
+   "charging_stations_count": 653,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 19984,
+   "ev_penetration_pct": 10.6
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.48,
+   "charging_stations_count": 653,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 16802,
+   "ev_penetration_pct": 8.4
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.51,
+   "charging_stations_count": 1306,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 37008,
+   "ev_penetration_pct": 14.3
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.44,
+   "charging_stations_count": 2285,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 75541,
+   "ev_penetration_pct": 13.3
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 108.19,
+   "charging_stations_count": 1959,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 46788,
+   "ev_penetration_pct": 11.2
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.51,
+   "charging_stations_count": 2938,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 58371,
+   "ev_penetration_pct": 10.7
+  },
+  {
+   "month_date": "2026-09-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.22,
+   "charging_stations_count": 979,
+   "avg_battery_cost_per_kwh_inr": 8370,
+   "ice_two_wheeler_sales": 40190,
+   "ev_penetration_pct": 8.2
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Andhra Pradesh",
+   "petrol_price_per_litre": 110.54,
+   "charging_stations_count": 1007,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 28939,
+   "ev_penetration_pct": 9.8
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Assam",
+   "petrol_price_per_litre": 98.75,
+   "charging_stations_count": 503,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 26669,
+   "ev_penetration_pct": 11.0
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Bihar",
+   "petrol_price_per_litre": 105.95,
+   "charging_stations_count": 503,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 49831,
+   "ev_penetration_pct": 5.7
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Delhi",
+   "petrol_price_per_litre": 95.67,
+   "charging_stations_count": 2349,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 51686,
+   "ev_penetration_pct": 14.7
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Gujarat",
+   "petrol_price_per_litre": 95.2,
+   "charging_stations_count": 2014,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 93808,
+   "ev_penetration_pct": 12.3
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Haryana",
+   "petrol_price_per_litre": 95.64,
+   "charging_stations_count": 1342,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 28297,
+   "ev_penetration_pct": 12.1
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Karnataka",
+   "petrol_price_per_litre": 103.83,
+   "charging_stations_count": 5705,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 86441,
+   "ev_penetration_pct": 19.6
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Kerala",
+   "petrol_price_per_litre": 108.24,
+   "charging_stations_count": 1678,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 27483,
+   "ev_penetration_pct": 14.5
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Madhya Pradesh",
+   "petrol_price_per_litre": 107.31,
+   "charging_stations_count": 1007,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 57839,
+   "ev_penetration_pct": 11.8
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Maharashtra",
+   "petrol_price_per_litre": 104.84,
+   "charging_stations_count": 4363,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 144029,
+   "ev_penetration_pct": 15.4
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Odisha",
+   "petrol_price_per_litre": 101.75,
+   "charging_stations_count": 671,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 23829,
+   "ev_penetration_pct": 11.1
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Punjab",
+   "petrol_price_per_litre": 98.63,
+   "charging_stations_count": 671,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 20858,
+   "ev_penetration_pct": 9.5
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Rajasthan",
+   "petrol_price_per_litre": 105.7,
+   "charging_stations_count": 1342,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 44989,
+   "ev_penetration_pct": 15.1
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Tamil Nadu",
+   "petrol_price_per_litre": 101.68,
+   "charging_stations_count": 2349,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 96907,
+   "ev_penetration_pct": 13.4
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Telangana",
+   "petrol_price_per_litre": 108.14,
+   "charging_stations_count": 2014,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 59373,
+   "ev_penetration_pct": 11.3
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "Uttar Pradesh",
+   "petrol_price_per_litre": 95.47,
+   "charging_stations_count": 3020,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 84753,
+   "ev_penetration_pct": 10.4
+  },
+  {
+   "month_date": "2026-10-01",
+   "state": "West Bengal",
+   "petrol_price_per_litre": 106.24,
+   "charging_stations_count": 1007,
+   "avg_battery_cost_per_kwh_inr": 8430,
+   "ice_two_wheeler_sales": 44915,
+   "ev_penetration_pct": 8.8
+  }
+ ]
+}
