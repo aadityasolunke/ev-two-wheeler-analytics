@@ -185,6 +185,16 @@ ORDER BY TABLE_NAME;
 
 
 
+SELECT 'raw_dms_sales'         AS table_name, COUNT(*) AS row_scount FROM bronze.raw_dms_sales
+UNION ALL SELECT 'raw_product_master',    COUNT(*) FROM bronze.raw_product_master
+UNION ALL SELECT 'raw_location_master',   COUNT(*) FROM bronze.raw_location_master
+UNION ALL SELECT 'raw_finance_subsidy',   COUNT(*) FROM bronze.raw_finance_subsidy
+UNION ALL SELECT 'raw_service_crm',       COUNT(*) FROM bronze.raw_service_crm
+UNION ALL SELECT 'raw_market_indicators', COUNT(*) FROM bronze.raw_market_indicators
+UNION ALL SELECT 'raw_sales_targets',     COUNT(*) FROM bronze.raw_sales_targets
+UNION ALL SELECT 'raw_dealer_master',     COUNT(*) FROM bronze.raw_dealer_master;
+
+
 ----error cheecking----
 select file_name, error_message 
 from bronze.load_log
