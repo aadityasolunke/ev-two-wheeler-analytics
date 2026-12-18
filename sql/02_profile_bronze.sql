@@ -457,3 +457,60 @@ LEFT JOIN (
 ) AS a ON TRY_CONVERT (DATE, t.month_date, 23) = a.month_date
     AND t.region = a.region AND t.vehicle_segment = a.vehicle_segment
 WHERE a.region IS NULL;
+
+
+-- ===== DEALER MASTER =====
+--KEYS
+SELECT COUNT(*) AS total_rows, COUNT(DISTINCT dealer_id) AS distinct_dealers 
+FROM bronze.raw_dealer_master;
+
+
+--text variants 
+SELECT 'city' AS col, city COLLATE Latin1_General_CS_AS AS val, DATALENGTH(city) AS bytes, COUNT(*) AS n
+FROM bronze.raw_dealer_master GROUP BY city COLLATE Latin1_General_CS_AS, DATALENGTH(city)
+UNION ALL
+SELECT 'player_code', player_code COLLATE Latin1_General_CS_AS, DATALENGTH(player_code), COUNT(*)
+FROM bronze.raw_dealer_master GROUP BY player_code COLLATE Latin1_General_CS_AS, DATALENGTH(player_code)
+UNION ALL
+SELECT 'dealer_type', dealer_type COLLATE Latin1_General_CS_AS, DATALENGTH(dealer_type), COUNT(*)
+FROM bronze.raw_dealer_master GROUP BY dealer_type COLLATE Latin1_General_CS_AS, DATALENGTH(dealer_type)
+UNION ALL
+SELECT 'status', status COLLATE Latin1_General_CS_AS, DATALENGTH(status), COUNT(*)
+FROM bronze.raw_dealer_master GROUP BY status COLLATE Latin1_General_CS_AS, DATALENGTH(status)
+ORDER BY col, val;
+
+--opening date format, conversion, range 
+SELECT SUM(CASE WHEN opening_date NOT LIKE '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]' THEN 1 ELSE 0 END) AS bad_format,
+SUM(CASE WHEN TRY_CONVERT(DATE, opening_date, 23) IS NULL THEN 1 ELSE 0 END) AS bad_date,
+MIN(TRY_CONVERT(DATE, opening_date, 23)) AS first_opening,
+MAX(TRY_CONVERT(DATE, opening_date,23)) AS last_opening
+FROM bronze.raw_dealer_master;
+
+--Dealer cities not in the location master 
+SELECT DISTINCT d.city
+FROM bronze.raw_dealer_master AS d 
+LEFT JOIN silver.location_master AS l ON UPPER(LTRIM(RTRIM(d.city))) = UPPER(l.city)
+WHERE l.city IS NULL;
+
+--Dealer players not in the product master 
+SELECT DISTINCT d.player_code 
+FROM bronze.raw_dealer_master AS d 
+LEFT JOIN(SELECT DISTINCT player_code FROM silver.product_master) AS p 
+ON LTRIM(RTRIM(d.player_code)) = p.player_code
+WHERE p.player_code IS NULL;
+
+
+---
+SELECT COUNT(*) AS city_player_months_without_dealer 
+from(
+    SELECT DISTINCT s.month_date, s.city, p.player_code
+    FROM silver.dms_sales AS s 
+    JOIN silver.product_master AS p ON s.model_code = p.model_code
+) AS x
+WHERE NOT EXISTS(
+    SELECT 1 
+    FROM bronze.raw_dealer_master AS d 
+    WHERE UPPER(LTRIM(RTRIM(d.city))) = UPPER(x.city)
+    AND LTRIM(RTRIM(d.player_code)) = x.player_code
+    AND TRY_CONVERT(DATE, d.opening_date, 23) <= EOMONTH (x.month_date)
+);

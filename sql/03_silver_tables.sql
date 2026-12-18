@@ -451,3 +451,48 @@ JOIN (
 ) AS a ON a.month_date = t.month_date AND a.region = t.region AND a.vehicle_segment = t.vehicle_segment
 WHERE t.month_date = '2026-10-01'
 ORDER BY t.region, t.vehicle_segment;
+
+/* ---------- silver.dealer_master ----------
+   Profiling found no quality issues, so Silver only converts types and trims text.
+   Grain: one row per dealer outlet.
+*/
+DROP TABLE IF EXISTS silver.dealer_master;
+CREATE TABLE silver.dealer_master(
+	dealer_id VARCHAR(30) NOT NULL PRIMARY KEY,
+	city VARCHAR(100) NOT NULL,
+	player_code VARCHAR(20) NOT NULL,
+	dealer_type VARCHAR(20) NOT NULL,
+	opening_date DATE NOT NULL,
+	status VARCHAR(20) NOT NULL,
+	source_file_name VARCHAR(255),
+	silver_loaded_at DATETIME2 DEFAULT SYSDATETIME()
+);
+GO 
+
+INSERT INTO silver.dealer_master 
+	(dealer_id, city, player_code, dealer_type, opening_date, status, source_file_name)
+SELECT 
+	LTRIM(RTRIM(dealer_id)),
+	LTRIM(RTRIM(city)),
+	LTRIM(RTRIM(player_code)),
+	LTRIM(RTRIM(dealer_type)),
+	TRY_CONVERT(DATE, opening_date, 23),
+	LTRIM(RTRIM(status)),
+	source_file_name
+FROM bronze.raw_dealer_master;
+
+
+
+
+-----verify 
+SELECT COUNT(*) AS rows_in_silver FROM silver.dealer_master;
+
+--Expect two types only  Exclusive and multi-brand 
+SELECT dealer_type, COUNT(*) AS n FROM silver.dealer_master GROUP BY dealer_type;
+
+--Network growth: a first preview of the dealer_count you'll rebuild in GOLD .
+--Expect 783 dealer open at the start of the data period and 1190 at the end.
+SELECT 
+	SUM(CASE WHEN opening_date <= '2023-11-30' THEN 1 ELSE 0 END) AS dealer_end_nov_2023,
+	SUM(CASE WHEN opening_date <= '2026-10-31' THEN 1 ELSE 0 END) AS dealers_end_oct_2026
+FROM silver.dealer_master;
