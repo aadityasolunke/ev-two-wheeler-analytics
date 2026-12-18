@@ -255,3 +255,205 @@ SELECT
 FROM bronze.raw_finance_subsidy;
 
 
+-- ===== SERVICE CRM =====
+
+SELECT COUNT(*) AS total_rows, COUNT(DISTINCT record_id) AS distinct_ids
+FROM bronze.raw_service_crm;
+
+--Service records with no matching sale(expect 0) 
+SELECT COUNT(*) AS service_without_sale
+FROM bronze.raw_service_crm AS c 
+LEFT JOIN silver.dms_sales AS s on c.record_id = s.record_id 
+WHERE s.record_id IS NULL;
+
+
+--Sales with no service record (expect 0) 
+SELECT COUNT(*) AS sale_without_service 
+FROM silver.dms_sales AS s 
+LEFT JOIN bronze.raw_service_crm AS c ON s.record_id = c.record_id 
+WHERE c.record_id IS NULL;
+
+
+--can values can be converted to number 
+SELECT 
+    SUM(CASE WHEN TRY_CAST(service_tickets AS INT) IS NULL THEN 1 ELSE 0 END) AS bad_tickets,
+    SUM(CASE WHEN TRY_CAST(warranty_claims AS INT) IS NULL THEN 1 ELSE 0 END) AS bad_claims,
+    SUM(CASE WHEN TRY_CAST(avg_service_cost_inr AS DECIMAL(10,2)) IS NULL THEN 1 ELSE 0 END) AS bad_cost,
+    SUM(CASE WHEN TRY_CAST(csat_score AS DECIMAL(4,2)) IS NULL THEN 1 ELSE 0 END) AS bad_csat,
+    SUM(CASE WHEN TRY_CAST(avg_running_cost_inr_per_km AS DECIMAL(6,3)) IS NULL THEN 1 ELSE 0 END) AS bad_running_cost
+    FROM bronze.raw_service_crm;
+
+--RANGES 
+SELECT 
+    MIN(TRY_CAST(service_tickets AS INT))  AS min_tickets, MAX(TRY_CAST(service_tickets AS INT))  AS max_tickets,
+    MIN(TRY_CAST(warranty_claims AS INT)) AS min_claims, MAX(TRY_CAST(warranty_claims AS INT)) AS max_claims,
+    MIN(TRY_CAST(avg_service_cost_inr AS DECIMAL(10,2))) AS min_cost, MAX(TRY_CAST(avg_service_cost_inr AS DECIMAL(10,2))) AS max_cost,
+    MIN(TRY_CAST(csat_score AS DECIMAL(4,2))) AS min_csat, MAX(TRY_CAST(csat_score AS DECIMAL(4,2))) AS max_csat,
+    MIN(TRY_CAST(avg_running_cost_inr_per_km AS DECIMAL (6,3))) AS min_run, MAX(TRY_CAST(avg_running_cost_inr_per_km AS DECIMAL(6,3))) AS max_run
+    FROM bronze.raw_service_crm;
+
+--LOGIC RULES 
+--A customer can't make more warranty claims than service visits.
+SELECT COUNT(*) AS claims_exceed_tickets
+FROM bronze.raw_service_crm
+WHERE TRY_CAST(warranty_claims AS INT) > TRY_CAST(service_tickets AS INT);
+
+
+--invalid values exist, and how many rows each? 
+SELECT csat_score, COUNT(*) AS n 
+FROM bronze.raw_service_crm 
+WHERE TRY_CAST(csat_score AS DECIMAL(4,2)) NOT BETWEEN 1 AND 5 
+GROUP BY csat_score
+ORDER BY csat_score;
+
+--TOTAL INVALID ROWS AND WHAT SHARE OF ALL ROWS THAT IS 
+SELECT COUNT(*) AS invalid_rows,
+    CAST(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM bronze.raw_service_crm) AS DECIMAL(6,3)) AS pct_of_rows
+FROM bronze.raw_service_crm
+WHERE TRY_CAST(csat_score AS DECIMAL(4,2)) NOT BETWEEN 1 AND 5 ;
+
+
+
+-- ===== MARKET INDICATORS =====
+--this table's grain is month × state, so test that
+
+--Is each month+state combination unique? 
+SELECT COUNT(*) AS Total_rows,
+    COUNT(DISTINCT CONCAT(month_date, '|',state)) AS distinct_month_state
+FROM bronze.raw_market_indicators;
+
+--completeness. Is every state present for every month?
+--how many months does each state have, and how many states are there overall? 
+
+SELECT COUNT(DISTINCT state) AS states,
+    COUNT(DISTINCT month_date) AS months
+FROM bronze.raw_market_indicators;
+
+--states that don't have all months 
+SELECT state, COUNT(*) AS months_present
+FROM bronze.raw_market_indicators
+GROUP BY state
+HAVING COUNT(*) <> 36;
+
+--Market states not found in location master
+SELECT DISTINCT m.state AS market_state
+FROM bronze.raw_market_indicators AS m 
+LEFT JOIN silver.location_master AS l ON LTRIM(RTRIM(m.state)) = l.state
+WHERE l.state IS NULL;
+
+--location master states with no market data 
+SELECT DISTINCT l.state AS master_state
+FROM silver.location_master AS l 
+LEFT JOIN bronze.raw_market_indicators AS m ON l.state = LTRIM(RTRIM(m.state))
+WHERE m.state IS NULL;
+
+
+-- Date format check (expect 0)
+SELECT COUNT(*) AS not_plain_date
+FROM bronze.raw_market_indicators
+WHERE month_date NOT LIKE '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]';
+
+-- Conversions, nulls and ranges
+SELECT
+  SUM(CASE WHEN TRY_CAST(petrol_price_per_litre       AS DECIMAL(7,2)) IS NULL THEN 1 ELSE 0 END) AS bad_petrol,
+  SUM(CASE WHEN TRY_CAST(charging_stations_count      AS INT)          IS NULL THEN 1 ELSE 0 END) AS bad_stations,
+  SUM(CASE WHEN TRY_CAST(avg_battery_cost_per_kwh_inr AS INT)          IS NULL THEN 1 ELSE 0 END) AS bad_battery_cost,
+  SUM(CASE WHEN TRY_CAST(ice_two_wheeler_sales        AS INT)          IS NULL THEN 1 ELSE 0 END) AS bad_ice_sales,
+  SUM(CASE WHEN TRY_CAST(ev_penetration_pct           AS DECIMAL(5,2)) IS NULL THEN 1 ELSE 0 END) AS bad_ev_pct,
+  MIN(TRY_CAST(petrol_price_per_litre AS DECIMAL(7,2)))  AS min_petrol, MAX(TRY_CAST(petrol_price_per_litre AS DECIMAL(7,2)))  AS max_petrol,
+  MIN(TRY_CAST(ev_penetration_pct AS DECIMAL(5,2)))      AS min_ev_pct, MAX(TRY_CAST(ev_penetration_pct AS DECIMAL(5,2)))      AS max_ev_pct,
+  MIN(TRY_CAST(charging_stations_count AS INT))          AS min_stations, MAX(TRY_CAST(charging_stations_count AS INT))        AS max_stations
+FROM bronze.raw_market_indicators;
+
+
+
+--expect  612 
+SELECT COUNT(*) AS rows_in_silver FROM silver.market_indicators;
+
+--Expect 36 months, 2023-11-01 to 2026-10-01 and 17 states 
+SELECT COUNT(DISTINCT month_date ) AS months, MIN(month_date) AS first_month,
+    MAX(month_date) AS last_month, COUNT(DISTINCT state) AS states
+FROM silver.market_indicators;
+
+--The key relationship: every sale should find its market row via city -> state.
+--Expect 0
+SELECT COUNT(*) AS sales_without_market_row
+FROM silver.dms_sales AS s
+JOIN silver.location_master AS l ON s.city = l.city
+LEFT JOIN silver.market_indicators AS m 
+    ON m.month_date = s.month_date AND m.state = l.state
+WHERE m.state IS NULL;
+
+
+-- ===== SALES TARGETS =====
+SELECT COUNT(*) AS total_rows,
+    COUNT(DISTINCT CONCAT(month_date, '|', region , '|' , vehicle_segment)) AS distinct_keys
+FROM bronze.raw_sales_targets;
+
+-- Spellings in the descriptive columns (case-sensitive + byte length)
+SELECT 'fiscal_year' AS col, fiscal_year COLLATE Latin1_General_CS_AS AS val, DATALENGTH(fiscal_year) AS bytes, COUNT(*) AS n
+FROM bronze.raw_sales_targets GROUP BY fiscal_year COLLATE Latin1_General_CS_AS, DATALENGTH(fiscal_year)
+UNION ALL
+SELECT 'region', region COLLATE Latin1_General_CS_AS, DATALENGTH(region), COUNT(*)
+FROM bronze.raw_sales_targets GROUP BY region COLLATE Latin1_General_CS_AS, DATALENGTH(region)
+UNION ALL
+SELECT 'vehicle_segment', vehicle_segment COLLATE Latin1_General_CS_AS, DATALENGTH(vehicle_segment), COUNT(*)
+FROM bronze.raw_sales_targets GROUP BY vehicle_segment COLLATE Latin1_General_CS_AS, DATALENGTH(vehicle_segment)
+ORDER BY col, val;
+
+--Formats , conversions and ranges 
+SELECT
+    SUM(CASE WHEN month_date NOT LIKE '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]' THEN 1 ELSE 0 END) AS bad_date_format,
+    SUM(CASE WHEN TRY_CAST(target_units AS INT) IS NULL THEN 1 ELSE 0 END) AS bad_target,
+    MIN(TRY_CAST(target_units AS INT)) AS min_target,
+    MAX(TRY_CAST(target_units AS INT)) AS max_target,
+    COUNT(DISTINCT month_date ) AS months
+    FROM bronze.raw_sales_targets;
+
+--is the fiscal year consistent with the month ? 
+--Each month  should map to exactly ONE fiscal year label 
+SELECT month_date, COUNT(DISTINCT fiscal_year) AS labels, MIN(fiscal_year) AS fiscal_year
+FROM bronze.raw_sales_targets
+GROUP BY month_date
+HAVING COUNT(DISTINCT fiscal_year) > 1; 
+
+--Cross-check against a rule: months Apr-Mar 
+SELECT COUNT(*) AS wrong_fy 
+FROM bronze.raw_sales_targets
+WHERE fiscal_year <> 
+    'FY' + CAST(CASE WHEN MONTH(TRY_CONVERT(DATE, month_date, 23)) >= 4
+                THEN YEAR(TRY_CONVERT(DATE,month_date,23))
+                ELSE YEAR(TRY_CONVERT(DATE, month_date, 23)) - 1 END AS VARCHAR(4))
+    +'-'+ 
+        RIGHT(CAST(CASE WHEN MONTH(TRY_CONVERT(DATE, month_date, 23)) >= 4
+                           THEN YEAR(TRY_CONVERT(DATE, month_date, 23)) + 1
+                           ELSE YEAR(TRY_CONVERT(DATE, month_date, 23)) END AS VARCHAR(4)), 2);
+
+
+--Actual sales combination (month X region X segment) that have NO target
+SELECT COUNT(*) AS actuals_without_target
+FROM(
+    SELECT s.month_date, l.region, p.vehicle_segment
+    FROM silver.dms_sales AS s 
+    JOIN silver.location_master AS l ON s.city = l.city
+    JOIN silver.product_master AS p ON s.model_code = p.model_code 
+    GROUP BY s.month_date, l.region, p.vehicle_segment
+) AS a 
+LEFT JOIN bronze.raw_sales_targets AS t 
+    ON TRY_CONVERT(DATE, t.month_date,23) =a.month_date
+    AND t.region = a.region AND t.vehicle_segment = a.vehicle_segment
+WHERE t.region IS NULL;
+
+
+--Targets that have NO actual sales. 
+SELECT COUNT(*) AS targets_without_actuals
+FROM bronze.raw_sales_targets AS t 
+LEFT JOIN (
+    SELECT s.month_date, l.region, p.vehicle_segment
+    FROM silver.dms_sales AS s 
+    JOIN silver.location_master AS l ON s.city = l.city
+    JOIN silver.product_master AS p ON s.model_code = p.model_code
+    GROUP BY s.month_date, l.region, p.vehicle_segment 
+) AS a ON TRY_CONVERT (DATE, t.month_date, 23) = a.month_date
+    AND t.region = a.region AND t.vehicle_segment = a.vehicle_segment
+WHERE a.region IS NULL;

@@ -290,3 +290,164 @@ SELECT COUNT(*) AS null_fin_pct FROM silver.finance_subsidy WHERE finance_penetr
 SELECT COUNT(*) AS matched
 FROM silver.dms_sales AS s
 INNER JOIN silver.finance_subsidy AS f ON s.record_id = f.record_id;
+
+
+
+
+
+/* ---------- silver.service_crm ----------
+   Cleaning rules (from profiling):
+   1. Numeric text -> proper types
+   2. csat_score outside 1-5 is invalid -> NULL, flagged in is_csat_invalid
+*/
+
+DROP TABLE IF EXISTS silver.service_crm;
+CREATE TABLE silver.service_crm(
+	record_id VARCHAR(20) NOT NULL PRIMARY KEY,
+	service_tickets INT NOT NULL,
+	warranty_claims INT NOT NULL,
+	avg_service_cost_inr DECIMAL(10,2) NOT NULL,
+	csat_score DECIMAL (4,2) NULL,
+	is_csat_invalid BIT NOT NULL,
+	avg_running_cost_inr_per_km DECIMAL(5,3) NOT NULL,
+	source_file_name VARCHAR(255),
+	silver_loaded_at DATETIME2 DEFAULT SYSDATETIME(),
+	CONSTRAINT ck_service_csat CHECK (csat_score BETWEEN 1 AND 5),
+	CONSTRAINT ck_service_claims CHECK (warranty_claims <= service_tickets)
+);
+GO
+
+WITH typed AS (
+	SELECT 
+		LTRIM(RTRIM(record_id)) AS record_id,
+		TRY_CAST(service_tickets AS INT) AS service_tickets,
+		TRY_CAST(warranty_claims AS INT) AS warranty_claims,
+		TRY_CAST(avg_service_cost_inr AS DECIMAL(10,2)) AS avg_service_cost_inr,
+		TRY_CAST(csat_score AS DECIMAL(4,2) ) AS csat_raw,
+		TRY_CAST(avg_running_cost_inr_per_km AS DECIMAL(5,3)) AS avg_running_cost_inr_per_km,
+		source_file_name
+	FROM bronze.raw_service_crm
+)
+INSERT INTO silver.service_crm
+	(record_id , service_tickets, warranty_claims, avg_service_cost_inr, csat_score,is_csat_invalid,
+	avg_running_cost_inr_per_km,source_file_name)
+SELECT
+	record_id , service_tickets, warranty_claims, avg_service_cost_inr,
+	CASE WHEN csat_raw BETWEEN 1 AND 5 THEN csat_raw END,
+	CASE WHEN csat_raw IS NULL OR csat_raw NOT BETWEEN 1 AND 5 THEN 1 ELSE 0 END,
+	avg_running_cost_inr_per_km, source_file_name
+FROM typed;
+
+
+--value check query 
+SELECT COUNT(*) AS row_in_silver FROM silver.service_crm;
+
+--EXPECT 15 AND 15 
+SELECT SUM(CAST(is_csat_invalid AS INT)) AS flagged,
+	COUNT(*) - COUNT(csat_score) AS null_csat
+from silver.service_crm;
+
+--EXPECT MIN ABOUT 3.5 AND MAX ABOUT 4.90 
+SELECT MIN(csat_score) AS min_csat, MAX(csat_score) AS max_csat FROM silver.service_crm;
+
+
+--SILVER TO SILVER MATCH WITH SALES
+SELECT COUNT(*) AS matched
+FROM silver.dms_sales AS s 
+INNER JOIN silver.service_crm AS c ON s.record_id = c.record_id;
+
+
+/* ---------- silver.market_indicators ----------
+   Profiling found no quality issues, so Silver only converts types.
+   Grain: one row per month + state.
+*/
+DROP TABLE IF EXISTS silver.market_indicators;
+CREATE TABLE silver.market_indicators(
+	month_date DATE NOT NULL,
+	state VARCHAR(100) NOT NULL,
+	petrol_price_per_litre DECIMAL(7,2) NOT NULL,
+	charging_stations_count INT NOT NULL,
+	avg_battery_cost_per_kwh_inr INT NOT NULL,
+	ice_two_wheeler_sales INT NOT NULL,
+	ev_penetration_pct DECIMAL(5,2) NOT NULL,
+	source_file_name VARCHAR(255),
+	silver_loaded_at DATETIME2 DEFAULT SYSDATETIME(),
+	CONSTRAINT pk_market PRIMARY KEY (month_date, state),
+	CONSTRAINT ck_market_pct CHECK (ev_penetration_pct BETWEEN 0 AND 100)
+);
+GO
+
+INSERT INTO silver.market_indicators
+	(month_date,state, petrol_price_per_litre,charging_stations_count,
+	avg_battery_cost_per_kwh_inr, ice_two_wheeler_sales, ev_penetration_pct, source_file_name)
+
+SELECT 
+	 TRY_CONVERT(DATE, month_date, 23),
+    LTRIM(RTRIM(state)),
+    TRY_CAST(petrol_price_per_litre AS DECIMAL(7,2)),
+    TRY_CAST(charging_stations_count AS INT),
+    TRY_CAST(avg_battery_cost_per_kwh_inr AS INT),
+    TRY_CAST(ice_two_wheeler_sales AS INT),
+    TRY_CAST(ev_penetration_pct AS DECIMAL(5,2)),
+    source_file_name
+FROM bronze.raw_market_indicators;
+
+
+/* ---------- silver.sales_targets ----------
+   Profiling found no quality issues, so Silver only converts types.
+   Grain: one row per month + region + segment.
+*/
+
+DROP TABLE IF EXISTS silver.sales_targets;
+CREATE TABLE silver.sales_targets(
+	fiscal_year VARCHAR(9) NOT NULL,
+	month_date  DATE NOT NULL,
+	region  VARCHAR(20) NOT NULL,
+	vehicle_segment VARCHAR(30) NOT NULL,
+	target_units INT NOT NULL,
+	source_file_name VARCHAR(255),
+	silver_loaded_at DATETIME2 DEFAULT SYSDATETIME(),
+	CONSTRAINT pk_targets PRIMARY KEY (month_date, region, vehicle_segment),
+	CONSTRAINT ck_targets_positive CHECK (target_units > 0 )
+
+);
+GO 
+
+INSERT INTO silver.sales_targets
+	(fiscal_year, month_date, region, vehicle_segment, target_units, source_file_name)
+SELECT 
+	LTRIM(RTRIM(fiscal_year)),
+	TRY_CONVERT(DATE, month_date, 23),
+	LTRIM(RTRIM(region)),
+	LTRIM(RTRIM(vehicle_segment)),
+	TRY_CAST(target_units AS INT),
+	source_file_name
+FROM bronze.raw_sales_targets;
+
+
+
+--expect 400 
+USE EV_Analytics;
+
+SElECT COUNT(*) AS rows_in_silver FROM silver.sales_targets;
+
+
+--expect 36 months, 4 regions, 3 segments 
+SELECT COUNT(DISTINCT month_date) AS months, COUNT(DISTINCT region) AS regions,
+	COUNT(DISTINCT vehicle_segment) AS segments
+FROM silver.sales_targets
+
+
+--actual vs target for latest month 
+SELECT t.region, t.vehicle_segment,t.target_units, a.actual_units,
+CAST (a.actual_units * 100/ t.target_units AS DECIMAL(6,1)) AS achivement_pct
+FROM silver.sales_targets AS t
+JOIN (
+	SELECT s.month_date, l.region, p.vehicle_segment, SUM(s.units_sold)AS actual_units
+	FROM silver.dms_sales AS s
+	JOIN silver.location_master AS l  ON s.city =l.city
+	JOIN silver.product_master AS p on  s.model_code = p.model_code
+	GROUP BY s.month_date, l.region, p.vehicle_segment 
+) AS a ON a.month_date = t.month_date AND a.region = t.region AND a.vehicle_segment = t.vehicle_segment
+WHERE t.month_date = '2026-10-01'
+ORDER BY t.region, t.vehicle_segment;
