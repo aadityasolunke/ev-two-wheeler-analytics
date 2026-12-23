@@ -260,3 +260,232 @@ FROM gold.dim_model AS m
 JOIN gold.dim_player AS pl ON m.player_key = pl.player_key
 JOIN gold.dim_segment AS sg ON m.segment_key = sg.segment_key
 ORDER BY m.model_key;
+
+
+
+--
+/* ---------- gold.dim_channel ----------
+   One row per sales channel + use type combination that exists in the data.
+*/
+DROP TABLE IF EXISTS gold.dim_channel;
+CREATE TABLE gold.dim_channel(
+	channel_key INT IDENTITY(1,1) PRIMARY KEY,
+	sales_channel VARCHAR(20) NOT NULL,
+	use_type VARCHAR(20) NOT NULL ,
+	CONSTRAINT uq_channel UNIQUE(sales_channel, use_type)
+);
+GO
+
+INSERT INTO  gold.dim_channel (sales_channel, use_type)
+SELECT DISTINCT sales_channel, use_type 
+FROM silver.dms_sales
+ORDER BY sales_channel, use_type;
+
+
+
+--Verify data 
+--Dealership/Personal, Fleet/Commercial, Online?personal 
+SELECT * FROM gold.dim_channel ORDER BY channel_key ;
+
+-- Every sale finds a channel row. 
+SELECT COUNT(*) AS sales_without_channel
+FROM silver.dms_sales AS s 
+LEFT JOIN gold.dim_channel As c 
+	ON s.sales_channel = c.sales_channel AND s.use_type = c.use_type
+WHERE c.channel_key IS NULL;
+
+
+/* ---------- gold.dim_subsidy_scheme and gold.dim_age_group ---------- */
+DROP TABLE IF EXISTS gold.dim_subsidy_scheme;
+DROP TABLE IF EXISTS gold.dim_age_group;
+GO
+
+CREATE TABLE gold.dim_subsidy_scheme(
+	subsidy_scheme_key INT IDENTITY(1,1) PRIMARY KEY,
+	subsidy_scheme VARCHAR(30) NOT NULL UNIQUE,
+	is_subsidised BIT NOT NULL
+);
+
+CREATE TABLE gold.dim_age_group(
+	age_group_key INT IDENTITY(1,1) PRIMARY KEY,
+	age_group  VARCHAR(10) NOT NULL,
+	sort_order TINYINT NOT NULL
+);
+GO
+
+INSERT INTO gold.dim_subsidy_scheme (subsidy_scheme, is_subsidised)
+SELECT DISTINCT subsidy_scheme,
+	CASE WHEN subsidy_scheme = 'NO Subsidy' THEN 0 ELSE 1 END
+FROM silver.finance_subsidy
+ORDER BY subsidy_scheme;
+
+INSERT INTO gold.dim_age_group(age_group, sort_order)
+SELECT DISTINCT dominant_age_group,
+		CASE dominant_age_group WHEN '18-25' THEN 1 WHEN '26-35' THEN 2 
+		                        WHEN '36-50' THEN 3 WHEN '50+' THEN 4 END
+FROM silver.dms_sales
+ORDER BY 2 ;
+
+
+--verify data 
+SELECT * FROM gold.dim_subsidy_scheme;
+SELECT * FROM gold.dim_age_group ORDER BY sort_order;
+
+
+
+--=============Fact Tables======================
+
+/* ---------- gold.fact_sales ----------
+   Grain: one row per sales record (record_id).
+   Combines silver.dms_sales + silver.finance_subsidy + silver.service_crm.
+*/
+DROP TABLE IF EXISTS gold.fact_sales;
+CREATE TABLE gold.fact_sales (
+	record_id  VARCHAR(20) NOT NULL PRIMARY KEY, 
+	date_key INT NOT NULL REFERENCES gold.dim_date(date_key),
+	city_key INT NOT NULL REFERENCES gold.dim_location(city_key) ,
+	model_key INT NOT NULL REFERENCES gold.dim_model (model_key),
+	channel_key INT NOT NULL REFERENCES gold.dim_channel(channel_key),
+	subsidy_scheme_key INT NOT NULL REFERENCES gold.dim_subsidy_scheme(subsidy_scheme_key),
+	age_group_key INT NOT NULL REFERENCES gold.dim_age_group(age_group_key),
+
+	--sales 
+	test_rides INT NOT NULL,
+	bookings INT NOT NULL,
+	units_sold INT NOT NULL,
+	new_registrations INT NOT NULL,
+
+	--price nd revenue 
+	avg_selling_price_inr INT NULL,
+	is_price_missing BIT NOT NULL,
+	revenue_inr BIGINT NULL,
+
+	--subsidy 
+	subsidy_per_unit_inr INT NOT NULL,
+	total_subsidy_inr BIGINT NOT NULL, 
+
+	--finance 
+	finance_penetration_pct DECIMAL(5,2) NULL,
+	financed_units DECIMAL(12,2) NULL,
+	avg_loan_interest_rate_pct DECIMAL(5,2) NOT NULL,
+	avg_down_payment_inr INT NOT NULL,
+
+	--buyer profile 
+	first_time_ev_buyer_pct DECIMAL(5,2) NOT NULL,
+	first_time_buyer_units DECIMAL(12,2) NOT NULL,
+
+	--service 
+	service_tickets INT NOT NULL,
+	warranty_claims INT NOT NULL,
+	avg_service_cost_inr DECIMAL(10,2) NOT NULL,
+	csat_score DECIMAL(4,2) NULL,
+	is_csat_invalid BIT NOT NULL,
+	avg_running_cost_inr_per_km DECIMAL(5,3) NOT NULL,
+
+	gold_loaded_at DATETIME2 DEFAULT SYSDATETIME()
+
+);
+GO
+
+--load data 
+INSERT INTO gold.fact_sales
+	(record_id,date_key,city_key,model_key,channel_key,subsidy_scheme_key,age_group_key,
+	test_rides,bookings,units_sold,new_registrations,
+	avg_selling_price_inr,is_price_missing,revenue_inr, 
+	subsidy_per_unit_inr,total_subsidy_inr,
+	finance_penetration_pct,financed_units,avg_loan_interest_rate_pct, avg_down_payment_inr,
+	first_time_ev_buyer_pct, first_time_buyer_units,
+	service_tickets,warranty_claims,avg_service_cost_inr,csat_score,is_csat_invalid,
+	avg_running_cost_inr_per_km)
+SELECT 
+	s.record_id , 
+	d.date_key, l.city_key, m.model_key, ch.channel_key, ss.subsidy_scheme_key, ag.age_group_key ,
+	s.test_rides, s.bookings, s.units_sold,s.new_registrations,
+	s.avg_selling_price_inr,
+	s.is_price_missing,
+	CAST(s.units_sold AS BIGINT) * s.avg_selling_price_inr,
+	f.subsidy_per_unit_inr,
+	CAST(s.units_sold AS BIGINT) * f.subsidy_per_unit_inr ,
+	f.finance_penetration_pct, 
+	CAST(s.units_sold * f.finance_penetration_pct / 100.0 AS DECIMAL(12,2)),
+	f.avg_loan_interest_rate_pct,
+	f.avg_down_payment_inr,
+	s.first_time_ev_buyer_pct,
+	CAST (s.units_sold * s.first_time_ev_buyer_pct / 100.0 AS DECIMAL(12,2)),
+	c.service_tickets, c.warranty_claims, c.avg_service_cost_inr,
+	c.csat_score, c.is_csat_invalid, c.avg_running_cost_inr_per_km
+FROM silver.dms_sales AS s 
+JOIN silver.finance_subsidy   AS f ON s.record_id = f.record_id
+JOIN silver.service_crm       AS c ON s.record_id = c.record_id 
+LEFT JOIN gold.dim_date       AS d ON s.month_date = d.month_date
+LEFT JOIN gold.dim_location   AS l ON s.city = l.city
+LEFT JOIN gold.dim_model      AS m ON s.model_code = m.model_code
+LEFT JOIN gold.dim_channel    AS ch ON s.sales_channel = ch.sales_channel AND s.use_type = ch.use_type
+LEFT JOIN gold.dim_subsidy_scheme AS ss ON f.subsidy_scheme = ss.subsidy_scheme
+LEFT JOIN gold.dim_age_group AS ag ON s.dominant_age_group = ag.age_group;
+	
+
+--Verify data 
+-- 1. Expect 38957
+SELECT COUNT(*) AS rows_in_fact FROM gold.fact_sales;
+
+-- 2. Totals must match Silver. Expect units 2900271 in both
+SELECT (SELECT SUM(CAST(units_sold AS BIGINT)) FROM gold.fact_sales)  AS gold_units,
+       (SELECT SUM(CAST(units_sold AS BIGINT)) FROM silver.dms_sales) AS silver_units;
+
+-- 3. Revenue: expect 311792075900 in both (rows with missing price excluded)
+SELECT (SELECT SUM(revenue_inr) FROM gold.fact_sales) AS gold_revenue,
+       (SELECT SUM(CAST(units_sold AS BIGINT) * avg_selling_price_inr) FROM silver.dms_sales) AS silver_revenue;
+
+-- 4. Missing-price rows have NULL revenue (not zero). Expect 60 and 60
+SELECT SUM(CAST(is_price_missing AS INT)) AS flagged,
+       COUNT(*) - COUNT(revenue_inr)      AS null_revenue
+FROM gold.fact_sales;
+
+-- 5. Your first real KPI: revenue by fiscal year
+SELECT d.fiscal_year, SUM(f.units_sold) AS units, SUM(f.revenue_inr) AS revenue_inr
+FROM gold.fact_sales AS f
+JOIN gold.dim_date AS d ON f.date_key = d.date_key
+GROUP BY d.fiscal_year
+ORDER BY d.fiscal_year;
+
+-- 6. The percentages become correct weighted rates. Both should look plausible (percent, between 0 and 100)
+SELECT CAST(SUM(first_time_buyer_units) * 100.0 / SUM(units_sold) AS DECIMAL(5,2)) AS first_time_buyer_pct,
+       CAST(SUM(financed_units)         * 100.0 / SUM(CASE WHEN financed_units IS NOT NULL THEN units_sold END) AS DECIMAL(5,2)) AS finance_pct
+FROM gold.fact_sales;
+
+
+
+
+
+--Fact Market and Fact target 
+
+DROP TABLE IF EXISTS gold.fact_dealer_network; 
+DROP TABLE IF EXISTS gold.fact_targets ;
+DROP TABLE IF EXISTS gold.fact_market;
+DROP TABLE IF EXISTS gold.fact_sales;
+GO
+
+--fact_market
+DROP TABLE IF EXISTS gold.fact_market;
+CREATE TABLE gold.fact_market(
+	date_key INT NOT NULL REFERENCES gold.dim_date(date_key),
+	state_key INT NOT NULL REFERENCES gold.dim_state(state_key),
+	petrol_price_per_litre DECIMAL(7,2) NOT NULL,
+	charging_stations_count INT NOT NULL,
+	avg_battery_cost_per_kwh_inr INT NOT NULL,
+	ice_two_wheeler_sales INT NOT NULL,
+	ev_penetration_pct DECIMAL(5,2) NOT NULL,
+	gold_loaded_at DATETIME2 DEFAULT SYSDATETIME(),
+	CONSTRAINT pk_fact_market PRIMARY KEY (date_key, state_key)
+);
+GO
+
+INSERT INTO gold.fact_market
+	(date_key, state_key,petrol_price_per_litre, charging_stations_count,
+	avg_battery_cost_per_kwh_inr, ice_two_wheeler_sales, ev_penetration_pct)
+SELECT d.date_key, st.state_key, m.petrol_price_per_litre, m.charging_stations_count,
+	   m.avg_battery_cost_per_kwh_inr ,m.ice_two_wheeler_sales, m.ev_penetration_pct
+FROM silver.market_indicators AS m 
+LEFT JOIN gold.dim_date AS d ON m.month_date = d.month_date
+LEFT JOIN gold.dim_state AS st ON m.state = st.state;
