@@ -489,3 +489,68 @@ SELECT d.date_key, st.state_key, m.petrol_price_per_litre, m.charging_stations_c
 FROM silver.market_indicators AS m 
 LEFT JOIN gold.dim_date AS d ON m.month_date = d.month_date
 LEFT JOIN gold.dim_state AS st ON m.state = st.state;
+
+
+--===GOLD fact_tagets 
+DROP TABLE IF EXISTS gold.fact_targets;
+
+CREATE TABLE gold.fact_targets(
+	date_key INT NOT NULL REFERENCES gold.dim_date(date_key),
+	region_key INT NOT NULL REFERENCES gold.dim_region(region_key),
+	segment_key INT NOT NULL REFERENCES gold.dim_segment(segment_key),
+	target_units INT NOT NULL,
+	gold_loaded_at DATETIME2 DEFAULT SYSDATETIME(),
+	CONSTRAINT pk_fact_targets PRIMARY KEY (date_key, region_key, segment_key)
+);
+GO
+
+
+INSERT INTO gold.fact_targets (date_key, region_key, segment_key,target_units)
+SELECT d.date_key, r.region_key, sg.segment_key, t.target_units
+FROM silver.sales_targets AS t 
+LEFT JOIN gold.dim_date AS d ON t.month_date = d.month_date 
+LEFT JOIN gold.dim_region AS r ON t.region = r.region
+LEFT JOIN gold.dim_segment AS sg ON t.vehicle_segment = sg.vehicle_segment;
+
+
+
+
+
+--Verify data
+SELECT (SELECT COUNT(*) FROM gold.fact_market) AS market_rows,
+	   (SELECT COUNT(*) FROM gold.fact_targets) AS target_rows;
+
+
+--total match Silver: target units should be equal in both columns 
+
+SELECT (SELECT SUM(CAST(target_units AS BIGINT)) FROM gold.fact_targets) AS gold_targets,
+       (SELECT SUM(CAST(target_units AS BIGINT)) FROM silver.sales_targets) AS silver_targets;
+
+
+
+--Full join path every sale finds a amarket row via city -> stte. 
+SELECT COUNT(*) AS sales_without_market_row
+FROM gold.fact_sales AS f
+JOIN gold.dim_location AS l ON f.city_key = l.city_key
+LEFT JOIN gold.fact_market AS m ON m.date_key = f.date_key AND m.state_key = l.state_key
+WHERE m.state_key IS NULL;
+
+
+--Actual VS target by fiscal year, built purely from GOLD tables 
+WITH actual AS (
+    SELECT f.date_key, l.region_key, m.segment_key, SUM(f.units_sold) AS actual_units
+    FROM gold.fact_sales AS f
+    JOIN gold.dim_location AS l ON f.city_key  = l.city_key
+    JOIN gold.dim_model    AS m ON f.model_key = m.model_key
+    GROUP BY f.date_key, l.region_key, m.segment_key
+)
+SELECT d.fiscal_year,
+       SUM(a.actual_units) AS actual_units,
+       SUM(t.target_units) AS target_units,
+       CAST(SUM(a.actual_units) * 100.0 / SUM(t.target_units) AS DECIMAL(6,1)) AS achievement_pct
+FROM gold.fact_targets AS t
+JOIN actual AS a ON a.date_key = t.date_key AND a.region_key = t.region_key AND a.segment_key = t.segment_key
+JOIN gold.dim_date AS d ON d.date_key = t.date_key
+GROUP BY d.fiscal_year
+ORDER BY d.fiscal_year;
+
