@@ -463,7 +463,7 @@ FROM gold.fact_sales;
 DROP TABLE IF EXISTS gold.fact_dealer_network; 
 DROP TABLE IF EXISTS gold.fact_targets ;
 DROP TABLE IF EXISTS gold.fact_market;
-DROP TABLE IF EXISTS gold.fact_sales;
+
 GO
 
 --fact_market
@@ -554,3 +554,83 @@ JOIN gold.dim_date AS d ON d.date_key = t.date_key
 GROUP BY d.fiscal_year
 ORDER BY d.fiscal_year;
 
+
+/* ---------- gold.fact_dealer_network ----------
+   Grain: month x city x player.
+   Calculated from silver.dealer_master (opening dates).
+*/
+
+DROP TABLE IF EXISTS gold.fact_dealer_network;
+CREATE TABLE gold.fact_dealer_network (
+    date_key INT NOT NULL REFERENCES gold.dim_date (date_key),
+    city_key INT NOT NULL REFERENCES gold.dim_location (city_key),
+    player_key INT NOT NULL REFERENCES gold.dim_player (player_key),
+    dealers_active INT NOT NULL,
+    exclusive_dealers INT NOT NULL,
+    multi_brand_dealers INT NOT NULL,
+    new_dealers_opened  INT NOT NULL,
+    gold_loaded_at DATETIME2 DEFAULT SYSDATETIME(),
+    CONSTRAINT pk_fact_dealer PRIMARY KEY (date_key, city_key, player_key)
+);
+GO
+
+WITH pairs AS (
+    SELECT DISTINCT city, player_code FROM silver.dealer_master
+)
+INSERT INTO gold.fact_dealer_network
+    (date_key, city_key, player_key, dealers_active, exclusive_dealers, multi_brand_dealers, new_dealers_opened)
+SELECT
+    dd.date_key, l.city_key, pl.player_key,
+    COUNT(CASE WHEN dm.opening_date <= EOMONTH(dd.month_date) THEN 1 END),
+    COUNT(CASE WHEN dm.opening_date <= EOMONTH(dd.month_date) AND dm.dealer_type = 'Exclusive'   THEN 1 END),
+    COUNT(CASE WHEN dm.opening_date <= EOMONTH(dd.month_date) AND dm.dealer_type = 'Multi-brand' THEN 1 END),
+    COUNT(CASE WHEN dm.opening_date >= dd.month_date AND dm.opening_date <= EOMONTH(dd.month_date) THEN 1 END)
+FROM gold.dim_date AS dd
+CROSS JOIN pairs AS p
+JOIN gold.dim_location AS l  ON p.city = l.city
+JOIN gold.dim_player   AS pl ON p.player_code = pl.player_code
+LEFT JOIN silver.dealer_master AS dm ON dm.city = p.city AND dm.player_code = p.player_code
+GROUP BY dd.date_key, l.city_key, pl.player_key;
+
+
+
+
+-- 1. Expect 5184
+SELECT COUNT(*) AS rows_in_fact FROM gold.fact_dealer_network;
+
+-- 2. Network size at the start and end: expect 783 and 1190 (the same numbers you got from the Silver table)
+SELECT SUM(CASE WHEN date_key = 20231101 THEN dealers_active END) AS dealers_nov_2023,
+       SUM(CASE WHEN date_key = 20261001 THEN dealers_active END) AS dealers_oct_2026
+FROM gold.fact_dealer_network;
+
+-- 3. Total new dealers opened during the period: expect 407
+SELECT SUM(new_dealers_opened) AS dealers_opened FROM gold.fact_dealer_network;
+
+-- 4. Types add up to the total: expect 0
+SELECT COUNT(*) AS mismatches
+FROM gold.fact_dealer_network
+WHERE exclusive_dealers + multi_brand_dealers <> dealers_active;
+
+-- 5. Every place that sold vehicles had an active dealer that month: expect 0
+SELECT COUNT(*) AS sales_without_dealer
+FROM (SELECT DISTINCT f.date_key, f.city_key, m.player_key
+      FROM gold.fact_sales AS f
+      JOIN gold.dim_model AS m ON f.model_key = m.model_key) AS x
+LEFT JOIN gold.fact_dealer_network AS n
+       ON n.date_key = x.date_key AND n.city_key = x.city_key AND n.player_key = x.player_key
+WHERE n.dealers_active IS NULL OR n.dealers_active = 0;
+
+
+--data checking 
+SELECT (SELECT COUNT(*) FROM silver.dms_sales)       AS sales,
+       (SELECT COUNT(*) FROM silver.finance_subsidy) AS finance,
+       (SELECT COUNT(*) FROM silver.service_crm)     AS service;
+
+
+--dimension check
+SELECT (SELECT COUNT(*) FROM gold.dim_date)           AS dates,       -- 36
+       (SELECT COUNT(*) FROM gold.dim_location)       AS cities,      -- 29
+       (SELECT COUNT(*) FROM gold.dim_model)          AS models,      -- 16
+       (SELECT COUNT(*) FROM gold.dim_channel)        AS channels,    -- 3
+       (SELECT COUNT(*) FROM gold.dim_subsidy_scheme) AS schemes,     -- 4
+       (SELECT COUNT(*) FROM gold.dim_age_group)      AS age_groups;  -- 4
